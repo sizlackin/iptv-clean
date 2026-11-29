@@ -223,6 +223,8 @@ https://aegis-cloudfront-1.tubi.video/6d6d0f24-8445-4b4c-bdf6-44f9e38beaa4/playl
 https://pb-ehs1glsha1juy.akamaized.net/Love_Nature_4K.m3u8
 #EXTINF:-1 tvg-id="LoveNature.ca@HD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Ftv.lovenature.com%2Fwp-content%2Fuploads%2F2024%2F10%2FLoveNature2024_Logo_full_colour-copy.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Outdoor" tvg-name="Love Nature",Love Nature
 https://mumbai-edge.smartplaytv.in/LoveNature/index.m3u8
+#EXTINF:-1 tvg-id="MaawjTV.af@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fmaawj.tv%2Fwp-content%2Fuploads%2F2025%2F03%2Ffavicon.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Maawj TV",Maawj TV
+https://maawjhls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="Matlock.us@CA" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.pluto.tv%2Fchannels%2F63da365f60bc8f0008a50f44%2FcolorLogoPNG.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Series" tvg-name="Matlock CA",Matlock CA
 https://jmp2.uk/plu-63da365f60bc8f0008a50f44.m3u8
 #EXTINF:-1 tvg-id="MHZ.ca@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2Fa5fw83n.jpg&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Entertainment" tvg-name="MHZ",MHZ
@@ -707,6 +709,8 @@ https://2-fss-1.streamhoster.com/pl_122/206858-4412960-1/playlist.m3u8
 https://c.streamhoster.com/link/hls/W5s3fS/inLo5pcsHjo/iqg9wps0m1x_5/playlist.m3u8
 #EXTINF:-1 tvg-id="AceTV.us@KCKSLD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FKtXQeeZ.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Entertainment" tvg-name="Ace TV KCKS-LD",Ace TV KCKS-LD
 https://2-fss-1.streamhoster.com/pl_154/amlst:205432-2055980/playlist.m3u8
+#EXTINF:-1 tvg-id="ACLCornholeTV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FlBIq2ZD.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Sports" tvg-name="ACL Cornhole TV",ACL Cornhole TV
+https://bbb-aclco-victoryplus.otteravision.com/bbb/aclco/aclco.m3u8
 #EXTINF:-1 tvg-id="ACTV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FZ6lB0Ww.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Legislative" tvg-name="ACTV (United States)",ACTV (United States)
 https://castus-vod-dev.s3.amazonaws.com/vod_clients/athens/live/ch2/video.m3u8
 #EXTINF:-1 tvg-id="AdrenalinaPuraTV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FPvid2iH.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Movies" tvg-name="Adrenalina Pura TV",Adrenalina Pura TV
@@ -2935,6 +2939,8 @@ https://jmp2.uk/plu-5c393cad2de254456f7ef8c2.m3u8
 https://jmp2.uk/plu-5812bcc8237a6ff45d16c407.m3u8
 #EXTINF:-1 tvg-id="SpiritTV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FyCp6vXz.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Music;Religious" tvg-name="Spirit TV",Spirit TV
 https://cdnlive.myspirit.tv/LS-ATL-43240-2/index.m3u8
+#EXTINF:-1 tvg-id="SportsFirstTV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FVxnwrjm.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Sports" tvg-name="Sports First TV",Sports First TV
+https://do5w74cshknmq.cloudfront.net/scheduler/scheduleMaster/442.m3u8
 #EXTINF:-1 tvg-id="SportsGrid.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FulGKX30.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Sports" tvg-name="SportsGrid",SportsGrid
 https://sportsgrid-tribal.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="SPTV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2Ffl8I3cg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Legislative" tvg-name="SPTV",SPTV
