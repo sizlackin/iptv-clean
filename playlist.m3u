@@ -642,7 +642,7 @@ https://amg00312-amg00312c30-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playli
 #EXTINF:-1 tvg-id="ABCNewsLive1.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F63%2FABC_News_Live_logo_2021.svg%2F960px-ABC_News_Live_logo_2021.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="News" tvg-name="ABC News Live 1",ABC News Live 1
 https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
 #EXTINF:-1 tvg-id="ABCNewsLive2.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F63%2FABC_News_Live_logo_2021.svg%2F960px-ABC_News_Live_logo_2021.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="News" tvg-name="ABC News Live 2",ABC News Live 2
-https://abcnews-streams.akamaized.net/hls/live/2023561/abcnewshudson2/master.m3u8
+https://abcnews-livestreams.akamaized.net/out/v1/d2152c41f0834ad585e5157619b5887b/abcn-live-02-cmaf-manifest/abcn-live-02-index.m3u8
 #EXTINF:-1 tvg-id="ABCNewsLive3.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F63%2FABC_News_Live_logo_2021.svg%2F960px-ABC_News_Live_logo_2021.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="News" tvg-name="ABC News Live 3",ABC News Live 3
 https://abcnews-livestreams.akamaized.net/out/v1/db9dd7bcb4ae42a884cd9d77b3b2c672/abcn-live-03-cmaf-manifest/abcn-live-03-index.m3u8
 #EXTINF:-1 tvg-id="ABCNewsLive4.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F63%2FABC_News_Live_logo_2021.svg%2F960px-ABC_News_Live_logo_2021.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="News" tvg-name="ABC News Live 4",ABC News Live 4
@@ -1155,7 +1155,7 @@ https://rpn.bozztv.com/gusa/gusa-celebrityscene/index.m3u8
 https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/cerritos/G0010_002/playlist.m3u8
 #EXTINF:-1 tvg-id="CFMTVChannel98.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FLGs524I.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Legislative" tvg-name="CFM TV Channel 98",CFM TV Channel 98
 https://cdn3.wowza.com/5/djRwZmQvTEJidmZD/cityftmyers/G2083_002/playlist.m3u8
-#EXTINF:-1 tvg-id="CGTV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fchampaignil.gov%2Fwp-content%2Fuploads%2F2011%2F06%2Fcgtv-page-logo.jpg&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Legislative" tvg-name="CGTV",CGTV
+#EXTINF:-1 tvg-id="CGTV.us@SD" tvg-logo="https://raw.githubusercontent.com/sizlackin/iptv-clean/main/posters/28f8a46e52c3.png" group-title="Legislative" tvg-name="CGTV",CGTV
 https://champaign-cablecast.cablecast.tv/live/stream-2/live.m3u8
 #EXTINF:-1 tvg-id="Channel10.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fspcity.org%2FImageRepository%2FDocument%3FdocumentID%3D4246&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Legislative" tvg-name="Channel 10 (United States)",Channel 10 (United States)
 https://cdn3.wowza.com/5/cFh0V0QwUVc4SDl2/santa-paula/G0930_002/playlist.m3u8
@@ -1453,8 +1453,6 @@ https://docurama-plex-ingest.cinedigm.com/playlist.m3u8
 https://aegis-cloudfront-1.tubi.video/ff0ad399-75ed-42ba-8c60-75bb6cb8c929/playlist.m3u8
 #EXTINF:-1 tvg-id="DontTellTheBride.uk@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2Fh0bc3Fa.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Series" tvg-name="Don't Tell The Bride",Don't Tell The Bride
 https://amg00426-lds-amg00426c15-samsung-au-3684.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Doraemon.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F0%2F01%2FDoraemon_Merch_EN_Logo.svg&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Animation;Kids" tvg-name="Doraemon",Doraemon
-https://live20.bozztv.com/giatvplayout7/giatv-209902/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-id="DoveChannel.us@SD" tvg-logo="https://raw.githubusercontent.com/sizlackin/iptv-clean/main/posters/96e8e8f67ca1.png" group-title="Family" tvg-name="Dove Channel",Dove Channel
 https://linear-896.frequency.stream/dist/cineverse/896/hls/master/playlist.m3u8
 #EXTINF:-1 tvg-id="DrGeneScott.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FDb3EI19.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Religious" tvg-name="Dr. Gene Scott",Dr. Gene Scott
@@ -3552,6 +3550,8 @@ https://aegis-cloudfront-1.tubi.video/e739361e-fa12-4cac-92f3-e0dbf332cd88/playl
 https://content.uplynk.com/channel/c66d1d2d9e2c46cea1cf22a33f6ca488.m3u8
 #EXTINF:-1 tvg-id="ABCNewsLive1.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F63%2FABC_News_Live_logo_2021.svg%2F960px-ABC_News_Live_logo_2021.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="News" tvg-name="ABC News Live 1",ABC News Live 1
 https://abcnews-streams.akamaized.net/hls/live/2023560/abcnewshudson1/master.m3u8
+#EXTINF:-1 tvg-id="ABCNewsLive2.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F63%2FABC_News_Live_logo_2021.svg%2F960px-ABC_News_Live_logo_2021.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="News" tvg-name="ABC News Live 2",ABC News Live 2
+https://abcnews-streams.akamaized.net/hls/live/2023561/abcnewshudson2/master.m3u8
 #EXTINF:-1 tvg-id="ABCNewsLive3.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F63%2FABC_News_Live_logo_2021.svg%2F960px-ABC_News_Live_logo_2021.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="News" tvg-name="ABC News Live 3",ABC News Live 3
 https://abcnews-streams.akamaized.net/hls/live/2023562/abcnewshudson3/master.m3u8
 #EXTINF:-1 tvg-id="ABCNewsLive4.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F63%2FABC_News_Live_logo_2021.svg%2F960px-ABC_News_Live_logo_2021.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="News" tvg-name="ABC News Live 4",ABC News Live 4
