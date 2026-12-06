@@ -715,6 +715,34 @@ https://turnerlive.warnermediacdn.com/hls/live/2023183/aseast/noslate/VIDEO_1_51
 https://turnerlive.warnermediacdn.com/hls/live/2023185/aswest/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-id="AdultSwimAquaTeenHungerForce.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FcvnniFH.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Animation" tvg-name="Adult Swim Aqua Teen Hunger Force",Adult Swim Aqua Teen Hunger Force
 https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8
+#EXTINF:-1 tvg-id="AdultSwimBlackJesus.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FQWzEK8i.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Series" tvg-name="Adult Swim Black Jesus [Not 24/7;Geo-blocked]",Adult Swim Black Jesus [Not 24/7;Geo-blocked]
+https://adultswim-vodlive.cdn.turner.com/live/black-jesus/stream.m3u8
+#EXTINF:-1 tvg-id="AdultSwimChannel5.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FG9TyeCN.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Entertainment" tvg-name="Adult Swim Channel 5",Adult Swim Channel 5
+https://adultswim-vodlive.cdn.turner.com/live/channel-5/stream.m3u8
+#EXTINF:-1 tvg-id="AdultSwimDreamCorpLLC.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FTSuWOBP.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Comedy" tvg-name="Adult Swim Dream Corp LLC",Adult Swim Dream Corp LLC
+https://adultswim-vodlive.cdn.turner.com/live/DREAM-CORP-LLC/stream.m3u8
+#EXTINF:-1 tvg-id="AdultSwimInfomercials.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2Fgu8luP0.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Entertainment" tvg-name="Adult Swim Infomercials",Adult Swim Infomercials
+https://adultswim-vodlive.cdn.turner.com/live/infomercials/stream.m3u8
+#EXTINF:-1 tvg-id="AdultSwimLastStreamOnTheLeft.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FbnZCZD2.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Entertainment" tvg-name="Adult Swim Last Stream On The Left",Adult Swim Last Stream On The Left
+https://adultswim-vodlive.cdn.turner.com/live/lsotl/stream.m3u8
+#EXTINF:-1 tvg-id="AdultSwimMetalocalypse.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FCaKq6Mt.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Entertainment" tvg-name="Adult Swim Metalocalypse",Adult Swim Metalocalypse
+https://adultswim-vodlive.cdn.turner.com/live/metalocalypse/stream.m3u8
+#EXTINF:-1 tvg-id="AdultSwimOffTheAir.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FX2qhBpO.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Relax" tvg-name="Adult Swim Off The Air",Adult Swim Off The Air
+https://adultswim-vodlive.cdn.turner.com/live/off-the-air/stream.m3u8
+#EXTINF:-1 tvg-id="AdultSwimPrimal.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FfRysIrL.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Animation" tvg-name="Adult Swim Primal",Adult Swim Primal
+https://adultswim-vodlive.cdn.turner.com/live/primal/stream.m3u8
+#EXTINF:-1 tvg-id="AdultSwimRickandMorty.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FuPV5CT1.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Animation" tvg-name="Adult Swim Rick and Morty",Adult Swim Rick and Morty
+https://adultswim-vodlive.cdn.turner.com/live/rick-and-morty/stream.m3u8
+#EXTINF:-1 tvg-id="AdultSwimRobotChicken.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FE6EJ14j.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Animation" tvg-name="Adult Swim Robot Chicken",Adult Swim Robot Chicken
+https://adultswim-vodlive.cdn.turner.com/live/robot-chicken/stream.m3u8
+#EXTINF:-1 tvg-id="AdultSwimSamuraiJack.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FUOZ4VTH.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Animation" tvg-name="Adult Swim Samurai Jack",Adult Swim Samurai Jack
+https://adultswim-vodlive.cdn.turner.com/live/samurai-jack/stream.m3u8
+#EXTINF:-1 tvg-id="AdultSwimTheEricAndreShow.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F47za7Yq.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Series" tvg-name="Adult Swim The Eric Andre Show [Not 24/7;Geo-blocked]",Adult Swim The Eric Andre Show [Not 24/7;Geo-blocked]
+https://adultswim-vodlive.cdn.turner.com/live/eric-andre/stream.m3u8
+#EXTINF:-1 tvg-id="AdultSwimTheVentureBros.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FZwNmt8Y.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Animation" tvg-name="Adult Swim The Venture Bros",Adult Swim The Venture Bros
+https://adultswim-vodlive.cdn.turner.com/live/venture-bros/stream.m3u8
+#EXTINF:-1 tvg-id="AdultSwimYourPrettyFaceIsGoingToHell.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FuLoRE4F.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Series" tvg-name="Adult Swim Your Pretty Face Is Going To Hell",Adult Swim Your Pretty Face Is Going To Hell
+https://adultswim-vodlive.cdn.turner.com/live/ypf/stream.m3u8
 #EXTINF:-1 tvg-id="AfroLandTV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FjvnkrEF.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Entertainment" tvg-name="AfroLandTV",AfroLandTV
 https://alt-al.otteravision.com/alt/al/al.m3u8
 #EXTINF:-1 tvg-id="AFTV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FUoiUwFj.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="AFTV",AFTV
@@ -1057,6 +1085,8 @@ https://jmp2.uk/plu-65244c403fd33c0008ffff31.m3u8
 https://a-cdn.klowdtv.com/live2/carstv_720p/playlist.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.us@East" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F80%2FCartoon_Network_2010_logo.svg%2F960px-Cartoon_Network_2010_logo.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Animation;Kids" tvg-name="Cartoon Network (United States) [Not 24/7;Geo-blocked]",Cartoon Network (United States) [Not 24/7;Geo-blocked]
 https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_3_1928000.m3u8
+#EXTINF:-1 tvg-id="CartoonNetwork.us@HDEast" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F80%2FCartoon_Network_2010_logo.svg%2F960px-Cartoon_Network_2010_logo.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Animation;Kids" tvg-name="Cartoon Network (United States) HD East [Not 24/7;Geo-blocked]",Cartoon Network (United States) HD East [Not 24/7;Geo-blocked]
+https://turnerlive.warnermediacdn.com/hls/live/2023160/tooneast/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-id="CartoonNetwork.us@West" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F80%2FCartoon_Network_2010_logo.svg%2F960px-Cartoon_Network_2010_logo.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Animation;Kids" tvg-name="Cartoon Network (United States) West",Cartoon Network (United States) West
 http://212.5.144.156:8080/cartoon/index.m3u8
 #EXTINF:-1 tvg-id="CatholicFaithNetwork.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2F0%2F07%2FCatholic_Faith_Network_2018.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Religious" tvg-name="Catholic Faith Network",Catholic Faith Network
@@ -1522,7 +1552,7 @@ https://cdn3.wowza.com/1/TUI5dU5ucnUxdGFD/ZFlVeGRl/hls/live/playlist.m3u8
 #EXTINF:-1 tvg-id="ExtremaTV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FZ1QVkqu.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Undefined" tvg-name="Extrema TV (United States)",Extrema TV (United States)
 http://livestreamcdn.net:1935/ExtremaTV/ExtremaTV/playlist.m3u8
 #EXTINF:-1 tvg-id="F1Channel.ie@US" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FcjXzWsI.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Sports" tvg-name="F1 Channel",F1 Channel
-https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
+https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts
 #EXTINF:-1 tvg-id="FailArmy.us@US" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FVIpQJxL.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Comedy" tvg-name="FailArmy",FailArmy
 https://failarmy-international-au.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FairgroundAICreatorTV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fraw.githubusercontent.com%2FRoqueDJ%2Fiptv-svg%2Fmain%2F1792454211883.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fairground AI Creator TV",Fairground AI Creator TV
@@ -1663,6 +1693,8 @@ https://amg00488-foxdigital-amg00488c4-vizio-us-900.playouts.now.amagi.tv/playli
 https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="FreeSpeechTV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FQq6heRq.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="News" tvg-name="Free Speech TV",Free Speech TV
 https://na.linear.zype.com/f2f02a72-71d0-45f3-829f-4ae51f721102/86ef0177-697d-41c4-be57-c4d1a2b83cad-hls4/live.m3u8
+#EXTINF:-1 tvg-id="FreeStuff.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2F31u.duckdns.org%2Flogo&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Animation" tvg-name="Free Stuff",Free Stuff
+https://31u.duckdns.org/hls/stream.m3u8
 #EXTINF:-1 tvg-id="FreebieTV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FKbmXdjm.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Entertainment" tvg-name="Freebie TV",Freebie TV
 https://d1h1d6qoy9vnra.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/Freebie-Plex/187.m3u8
 #EXTINF:-1 tvg-id="Freeform.us@East" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co%2FqYtLJt8Q%2FIMG-2280.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Family" tvg-name="Freeform",Freeform
@@ -3919,6 +3951,8 @@ https://circle-xumo.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CNN.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fjiotvimages.cdn.jio.com%2Fdare_images%2Fimages%2FCNN.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="News" tvg-name="CNN",CNN
 #EXTVLCOPT:http-referrer=https://usnewson.com
 https://p13.usnlive.com/stream/cnn.m3u8
+#EXTINF:-1 tvg-id="CNN.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fjiotvimages.cdn.jio.com%2Fdare_images%2Fimages%2FCNN.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="News" tvg-name="CNN",CNN
+https://turnerlive.warnermediacdn.com/hls/live/2023181/toonwest/noslate/VIDEO_1_5128000.m3u8
 #EXTINF:-1 tvg-id="CNNenEspanol.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb6%2FLogo_de_CNN_en_Espa%25C3%25B1ol_%25282010-2015%2529.svg%2F960px-Logo_de_CNN_en_Espa%25C3%25B1ol_%25282010-2015%2529.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="News" tvg-name="CNN en Espanol",CNN en Espanol
 https://streaming.onnethn.com/CNN_ESPANOL/playlist.m3u8
 #EXTINF:-1 tvg-id="ColdCaseFiles.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FmowSfj6.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Series" tvg-name="Cold Case Files",Cold Case Files
@@ -4137,6 +4171,8 @@ https://aegis-cloudfront-1.tubi.video/20bf77c0-dc60-46ae-8e87-c01cc7a836fc/playl
 https://estrellatv-vizio.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="EstrellaTV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FIZxjnyp.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Entertainment" tvg-name="Estrella TV",Estrella TV
 https://estrellatv-xumo.amagi.tv/playlist.m3u8
+#EXTINF:-1 tvg-id="F1Channel.ie@US" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FcjXzWsI.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Sports" tvg-name="F1 Channel",F1 Channel
+https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="FailArmy.us@US" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FVIpQJxL.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Comedy" tvg-name="FailArmy",FailArmy
 https://jmp2.uk/plu-62bdb5500c21270007218ce1.m3u8
 #EXTINF:-1 tvg-id="FailArmy.us@US" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FVIpQJxL.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Comedy" tvg-name="FailArmy",FailArmy

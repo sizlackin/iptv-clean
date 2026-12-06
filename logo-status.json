@@ -3,8 +3,12 @@
   "checked": "2026-12-02",
   "failures": 0
  },
+ "https://31u.duckdns.org/logo": {
+  "checked": "2026-12-06",
+  "failures": 0
+ },
  "https://admin.worldlivetv.stream/upload/files/thumbnail/vuth_1676133370_91639_20154.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://botflix.tv/assets/img/botflix-mark.90c6a6f9a4.webp": {
@@ -28,8 +32,8 @@
   "failures": 0
  },
  "https://champaignil.gov/wp-content/uploads/2011/06/cgtv-page-logo.jpg": {
-  "checked": "2026-12-05",
-  "failures": 4
+  "checked": "2026-12-06",
+  "failures": 5
  },
  "https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png": {
   "checked": "2026-12-02",
@@ -212,7 +216,7 @@
   "failures": 0
  },
  "https://i.imgur.com/00tsvjE.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://i.imgur.com/05Xdqa6.png": {
@@ -493,6 +497,10 @@
  },
  "https://i.imgur.com/43s7KXt.png": {
   "checked": "2026-12-02",
+  "failures": 0
+ },
+ "https://i.imgur.com/47za7Yq.png": {
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://i.imgur.com/4Autljp.png": {
@@ -1007,6 +1015,10 @@
   "checked": "2026-12-02",
   "failures": 0
  },
+ "https://i.imgur.com/CaKq6Mt.png": {
+  "checked": "2026-12-06",
+  "failures": 0
+ },
  "https://i.imgur.com/CeMf68L.png": {
   "checked": "2026-12-02",
   "failures": 0
@@ -1079,8 +1091,12 @@
   "checked": "2026-12-05",
   "failures": 0
  },
+ "https://i.imgur.com/E6EJ14j.png": {
+  "checked": "2026-12-06",
+  "failures": 0
+ },
  "https://i.imgur.com/E84jnP8.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://i.imgur.com/EHGOQhj.png": {
@@ -1092,7 +1108,7 @@
   "failures": 0
  },
  "https://i.imgur.com/EL0rWD3.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://i.imgur.com/EL9Bwtf.png": {
@@ -1196,7 +1212,7 @@
   "failures": 0
  },
  "https://i.imgur.com/FyNot5W.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://i.imgur.com/FzM95rH.png": {
@@ -1221,6 +1237,10 @@
  },
  "https://i.imgur.com/G7lONcu.png": {
   "checked": "2026-12-02",
+  "failures": 0
+ },
+ "https://i.imgur.com/G9TyeCN.png": {
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://i.imgur.com/GBeBWNR.png": {
@@ -1876,7 +1896,7 @@
   "failures": 0
  },
  "https://i.imgur.com/PIaNjfa.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://i.imgur.com/PJdzoLN.png": {
@@ -1943,6 +1963,10 @@
   "checked": "2026-12-02",
   "failures": 0
  },
+ "https://i.imgur.com/QWzEK8i.png": {
+  "checked": "2026-12-06",
+  "failures": 0
+ },
  "https://i.imgur.com/QZcENP2.png": {
   "checked": "2026-12-02",
   "failures": 0
@@ -1956,7 +1980,7 @@
   "failures": 0
  },
  "https://i.imgur.com/QsANRSu.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://i.imgur.com/QsFBCWv.png": {
@@ -2119,6 +2143,10 @@
   "checked": "2026-12-02",
   "failures": 0
  },
+ "https://i.imgur.com/TSuWOBP.png": {
+  "checked": "2026-12-06",
+  "failures": 0
+ },
  "https://i.imgur.com/TUMiKCX.png": {
   "checked": "2026-12-05",
   "failures": 0
@@ -2213,6 +2241,10 @@
  },
  "https://i.imgur.com/UNZ8bef.png": {
   "checked": "2026-12-02",
+  "failures": 0
+ },
+ "https://i.imgur.com/UOZ4VTH.png": {
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://i.imgur.com/UfN6aAi.png": {
@@ -2336,7 +2368,7 @@
   "failures": 0
  },
  "https://i.imgur.com/Vxnwrjm.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://i.imgur.com/W0Jvi5o.png": {
@@ -2399,8 +2431,12 @@
   "checked": "2026-12-02",
   "failures": 0
  },
+ "https://i.imgur.com/X2qhBpO.png": {
+  "checked": "2026-12-06",
+  "failures": 0
+ },
  "https://i.imgur.com/XD1Tpet.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://i.imgur.com/XDNXJCl.png": {
@@ -2444,7 +2480,7 @@
   "failures": 0
  },
  "https://i.imgur.com/XxfET68.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://i.imgur.com/Y3EV3DL.png": {
@@ -2557,6 +2593,10 @@
  },
  "https://i.imgur.com/Zh60l1x.png": {
   "checked": "2026-12-02",
+  "failures": 0
+ },
+ "https://i.imgur.com/ZwNmt8Y.png": {
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://i.imgur.com/Zz9SgY8.png": {
@@ -2681,6 +2721,10 @@
  },
  "https://i.imgur.com/bjcpeVH.png": {
   "checked": "2026-12-02",
+  "failures": 0
+ },
+ "https://i.imgur.com/bnZCZD2.png": {
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://i.imgur.com/bpc4v0u.png": {
@@ -2883,6 +2927,10 @@
   "checked": "2026-11-30",
   "failures": 0
  },
+ "https://i.imgur.com/fRysIrL.png": {
+  "checked": "2026-12-06",
+  "failures": 0
+ },
  "https://i.imgur.com/fU0ZhKD.png": {
   "checked": "2026-12-02",
   "failures": 0
@@ -2967,6 +3015,10 @@
   "checked": "2026-11-30",
   "failures": 0
  },
+ "https://i.imgur.com/gu8luP0.png": {
+  "checked": "2026-12-06",
+  "failures": 0
+ },
  "https://i.imgur.com/gwPaw3v.png": {
   "checked": "2026-12-02",
   "failures": 0
@@ -2996,7 +3048,7 @@
   "failures": 0
  },
  "https://i.imgur.com/h5EWT2n.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://i.imgur.com/h8DioXU.png": {
@@ -3176,7 +3228,7 @@
   "failures": 0
  },
  "https://i.imgur.com/kEETRln.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://i.imgur.com/kHFlTEy.png": {
@@ -3236,7 +3288,7 @@
   "failures": 0
  },
  "https://i.imgur.com/lBIq2ZD.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://i.imgur.com/lCpf5P1.png": {
@@ -3264,7 +3316,7 @@
   "failures": 0
  },
  "https://i.imgur.com/lUBnKK1.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://i.imgur.com/lZvNXA1.png": {
@@ -3296,7 +3348,7 @@
   "failures": 0
  },
  "https://i.imgur.com/m5Anun9.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://i.imgur.com/m80uxdz.png": {
@@ -3791,6 +3843,14 @@
   "checked": "2026-12-02",
   "failures": 0
  },
+ "https://i.imgur.com/uLoRE4F.png": {
+  "checked": "2026-12-06",
+  "failures": 0
+ },
+ "https://i.imgur.com/uPV5CT1.png": {
+  "checked": "2026-12-06",
+  "failures": 0
+ },
  "https://i.imgur.com/uVdKHMG.png": {
   "checked": "2026-11-30",
   "failures": 0
@@ -3996,7 +4056,7 @@
   "failures": 0
  },
  "https://i.imgur.com/xsm8mMd.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://i.imgur.com/xtbkDDN.png": {
@@ -4124,7 +4184,7 @@
   "failures": 0
  },
  "https://i.postimg.cc/cLft65S5/Dmin-CTnq-400x400.jpg": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://iili.io/FxYNwOB.md.png": {
@@ -4812,7 +4872,7 @@
   "failures": 0
  },
  "https://images.squarespace-cdn.com/content/v1/6a233007201fda6808a47ff9/f4f45cba-d340-4963-860a-37edaf91bc7f/BarkTV_Horizontal_Color.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://img-evg3.tv360.bitel.com.pe/peru-image/2024/12/24/23/1735058961578/eaf883fb926d_480_270.png": {
@@ -4820,7 +4880,7 @@
   "failures": 0
  },
  "https://img-evg3.tv360.bitel.com.pe/peru-image/2024/12/31/22/1735657792230/b870c45f862d_480_270.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://img.static-ottera.com/prod/tg/linear_channel/thumbnails/widescreen/EJIyYyBMkbW5UntSCAkGp-uLla7Z8KWHvDjyEqoOf3k.jpg": {
@@ -4896,7 +4956,7 @@
   "failures": 0
  },
  "https://m.media-amazon.com/images/I/718bHckb8eL.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://m.media-amazon.com/images/I/71dgsQwVcNL.png": {
@@ -4904,7 +4964,7 @@
   "failures": 0
  },
  "https://maawj.tv/wp-content/uploads/2025/03/favicon.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://ml.globenewswire.com/Resource/Download/93a3878f-0cee-4b51-b851-bd519049af8d": {
@@ -4928,8 +4988,8 @@
   "failures": 0
  },
  "https://pickleballtv.com/wp-content/themes/bootscore-child-main/img/logo/full-logo.svg": {
-  "checked": "2026-12-05",
-  "failures": 15
+  "checked": "2026-12-06",
+  "failures": 16
  },
  "https://play-lh.googleusercontent.com/3716tvZCgzpIt-X1giV8jKwCdC8zwOI4eMUfO_ETWzNX6eGKIi2RiUK9a_fr6BCzjw": {
   "checked": "2026-11-30",
@@ -4944,7 +5004,7 @@
   "failures": 0
  },
  "https://press.upentertainment.com/wp-content/uploads/2022/03/aspire-tv-life-logo.jpg": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://provider-static.plex.tv/a/epg/channels/logos/gracenote/a1a2cdc3d6f0714c586e9959732580c7.png": {
@@ -5020,12 +5080,12 @@
   "failures": 0
  },
  "https://raw.githubusercontent.com/RoqueDJ/iptv-svg/main/1792454211883.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://retrovisionmia.com/assets/retrovision-logo-BHToA3lv.png": {
-  "checked": "2026-12-05",
-  "failures": 5
+  "checked": "2026-12-06",
+  "failures": 6
  },
  "https://spcity.org/ImageRepository/Document?documentID=4246": {
   "checked": "2026-12-02",
@@ -5036,7 +5096,7 @@
   "failures": 0
  },
  "https://static.wikia.nocookie.net/logopedia/images/0/09/Charge!_network_logo.png/revision/latest/scale-to-width-down/512/": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://static.wikia.nocookie.net/logopedia/images/1/12/0mk7F5ao.png/revision/latest/scale-to-width-down/512": {
@@ -5084,7 +5144,7 @@
   "failures": 0
  },
  "https://static.wixstatic.com/media/ba7a6c_6cc667c69cf24b94934b9d7f2e9853a5~mv2.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://t4.ftcdn.net/jpg/03/88/22/21/360_F_388222175_D6PTsMoUyegpPJ63zvkecPsZAttc95mD.jpg": {
@@ -5096,7 +5156,7 @@
   "failures": 0
  },
  "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Showtime_Family_Zone.svg/960px-Showtime_Family_Zone.svg.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/TBS_2020.svg/960px-TBS_2020.svg.png": {
@@ -5144,15 +5204,15 @@
   "failures": 0
  },
  "https://upload.wikimedia.org/wikipedia/commons/5/50/WCBITVDT.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://upload.wikimedia.org/wikipedia/commons/6/69/ShopHQ_2019_Logo.png": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://upload.wikimedia.org/wikipedia/commons/7/70/NBC_LX_Home_2023.svg": {
-  "checked": "2026-11-29",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://upload.wikimedia.org/wikipedia/commons/7/71/KBZK_7_logo.png?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled": {
@@ -5200,7 +5260,7 @@
   "failures": 0
  },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/DPel%C3%ADcula_2021.svg/960px-DPel%C3%ADcula_2021.svg.png": {
-  "checked": "2026-11-26",
+  "checked": "2026-12-06",
   "failures": 0
  },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/TVA_logo_2020.svg/960px-TVA_logo_2020.svg.png": {
@@ -5583,8 +5643,8 @@
   "failures": 0
  },
  "https://www.samsung.com/us/smg/content/dam/s7/home/televisions-and-home-theater/tvs/tv-plus/all-channels/08182020/Wild%20N%20Out_190x190.png?raw=true": {
-  "checked": "2026-12-05",
-  "failures": 129
+  "checked": "2026-12-06",
+  "failures": 130
  },
  "https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg": {
   "checked": "2026-12-02",
@@ -5619,8 +5679,8 @@
   "failures": 0
  },
  "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/666988e3bac4421ebc533621/images/logo_20231219_215208_70.png": {
-  "checked": "2026-12-05",
-  "failures": 129
+  "checked": "2026-12-06",
+  "failures": 130
  },
  "https://yt3.googleusercontent.com/CRP3YudPa55QypbDnIvuh3erLZTsn2HK8ESR-2fJFFiLJVf7US2CKQELCKK_UowmHA3wCjAdxg=s512-c-k-c0x00ffffff-no-rj": {
   "checked": "2026-12-02",
