@@ -1019,6 +1019,10 @@ https://bonappetit-samsung.amagi.tv/playlist.m3u8
 https://jmp2.uk/plu-68e9913c4a666b9054849832.m3u8
 #EXTINF:-1 tvg-id="Boomerang.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F35%2FBoomerang_2014_logo.svg%2F960px-Boomerang_2014_logo.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Kids" tvg-name="Boomerang (United States)",Boomerang (United States)
 http://23.237.104.106:8080/USA_BOOMERANG/index.m3u8
+#EXTINF:-1 tvg-id="BotflixKids.us@HD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fbotflixkids.com%2Fassets%2Fimg%2Fbk-badge-160.webp&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Animation;Kids" tvg-name="Botflix Kids",Botflix Kids
+https://hls.botflix.tv/kids/index.m3u8
+#EXTINF:-1 tvg-id="BotflixNewsNetwork.us@HD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fbotflix.tv%2Fassets%2Fimg%2Fbotflix-mark.90c6a6f9a4.webp&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="News" tvg-name="Botflix News Network",Botflix News Network
+https://hls.botflix.tv/bnn/index.m3u8
 #EXTINF:-1 tvg-id="BotflixRadioo.us@HD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fbotflix.tv%2Fassets%2Fimg%2Fbotflix-mark.90c6a6f9a4.webp&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Music" tvg-name="Botflix Radioo",Botflix Radioo
 https://hls.botflix.tv/radioo/index.m3u8
 #EXTINF:-1 tvg-id="BotflixTV.us@HD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fbotflix.tv%2Fassets%2Fimg%2Fbotflix-mark.90c6a6f9a4.webp&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Animation;Entertainment" tvg-name="Botflix TV",Botflix TV
@@ -1717,8 +1721,6 @@ http://23.237.104.106:8080/USA_FUSE/index.m3u8
 https://tvsen7.aynascope.net/fx/index.m3u8
 #EXTINF:-1 tvg-id="G10TV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F5VPgAxB.jpg&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Legislative" tvg-name="G10TV",G10TV
 https://reflect-jacksonville.cablecast.tv/live-8/live/live.m3u8
-#EXTINF:-1 tvg-id="Gagsnetwork.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FENj5GIp.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Comedy" tvg-name="Gagsnetwork",Gagsnetwork
-http://s7.merlive.am/gagsnetwork/index.m3u8
 #EXTINF:-1 tvg-id="Galavision.us@EastHD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Faf%2FGalavision_Logo_2024.svg%2F960px-Galavision_Logo_2024.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Galavision East",Galavision East
 https://streaming-live-fcdn.api.prd.univisionnow.com/galaeast/galaeast.isml/hls/galaeast.m3u8
 #EXTINF:-1 tvg-id="Galavision.us@West" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Faf%2FGalavision_Logo_2024.svg%2F960px-Galavision_Logo_2024.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Galavision West",Galavision West
@@ -2619,6 +2621,8 @@ https://amg27547-amg27547c1-amgplt0022.playout.now3.amagi.tv/playlist.m3u8
 https://frndlymsl.akamaized.net/hls/live/2006426/pixlmsl/pixlmsl/playlist.m3u8?hdnts=st=1606053234~exp=3216054041~acl=*~hmac=208d261d9f98d76a5ac30aa2ce51751f88ee50cfc24812b7cbea8b0397489a07
 #EXTINF:-1 tvg-id="Placid.us@EastHD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wikitide.net%2Findietvwiki%2F0%2F03%2FPlacid_%282026%29.svg&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Animation" tvg-name="Placid",Placid
 https://toy.vcdn.fyi/placid/index.m3u8
+#EXTINF:-1 tvg-id="PleasantProgramming.us@HD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fbotflix.tv%2Fassets%2Fimg%2Fbotflix-mark.90c6a6f9a4.webp&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Music;Relax" tvg-name="Pleasant Programming",Pleasant Programming
+https://hls.botflix.tv/pleasant-programming/index.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAction.us@US" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FtDapGal.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Movies" tvg-name="Pluto TV Action",Pluto TV Action
 https://jmp2.uk/plu-561d7d484dc7c8770484914a.m3u8
 #EXTINF:-1 tvg-id="PlutoTVAdventure.us@US" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.pluto.tv%2Fchannels%2F653bdb0fbdf3cf00089cc395%2FcolorLogoPNG.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Entertainment;Outdoor;Series" tvg-name="Pluto TV Adventure",Pluto TV Adventure
@@ -3405,6 +3409,8 @@ https://jmp2.uk/plu-61d4c2817a823d00070ba53e.m3u8
 http://23.237.104.106:8080/USA_VH1/index.m3u8
 #EXTINF:-1 tvg-id="VH1QueensofReality.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.pluto.tv%2Fchannels%2F66abefe5d2d50d00082c7d12%2FcolorLogoPNG.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Entertainment" tvg-name="VH1 Queens of Reality",VH1 Queens of Reality
 https://jmp2.uk/plu-66abefe5d2d50d00082c7d12.m3u8
+#EXTINF:-1 tvg-id="VH010.us@HD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fbotflix.tv%2Fassets%2Fimg%2Fbotflix-mark.90c6a6f9a4.webp&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Music" tvg-name="VH010",VH010
+https://hls.botflix.tv/vh010/index.m3u8
 #EXTINF:-1 tvg-id="VICETV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fdc%2FVice_TV_logo.svg%2F960px-Vice_TV_logo.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Undefined" tvg-name="VICE TV",VICE TV
 http://23.237.104.106:8080/USA_VICETV/index.m3u8
 #EXTINF:-1 tvg-id="VidaMejorTV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F1hJ16i0.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Religious" tvg-name="Vida Mejor TV",Vida Mejor TV
@@ -4281,8 +4287,6 @@ https://www.funroads-hls1.com/funroads.m3u8
 http://104.143.4.5:2080/funroads.m3u8
 #EXTINF:-1 tvg-id="FunRoads.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F2Q6TENm.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Auto;Travel" tvg-name="Fun Roads",Fun Roads
 https://a-cdn.klowdtv.com/live3/funroads_720p/playlist.m3u8
-#EXTINF:-1 tvg-id="Gagsnetwork.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FENj5GIp.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Comedy" tvg-name="Gagsnetwork",Gagsnetwork
-http://stream.mcquack.net/458/index.m3u8
 #EXTINF:-1 tvg-id="GameShowCentral.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FUuc5h1s.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Entertainment" tvg-name="Game Show Central",Game Show Central
 https://jmp2.uk/plu-62e90e8cb05d2b0007f10a61.m3u8
 #EXTINF:-1 tvg-id="GameShowCentral.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FUuc5h1s.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Entertainment" tvg-name="Game Show Central",Game Show Central
