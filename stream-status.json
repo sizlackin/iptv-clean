@@ -5,7 +5,7 @@
   "fail_days": 74,
   "last": "dead",
   "last_fail_day": "2026-12-16",
-  "why": "can't connect ([Errno 113] No route to host)"
+  "why": "no answer (timed out)"
  },
  "http://103.154.3.101:5001/live/960.m3u8": {
   "checked": "2026-12-16",
@@ -13,7 +13,7 @@
   "fail_days": 74,
   "last": "dead",
   "last_fail_day": "2026-12-16",
-  "why": "can't connect ([Errno 113] No route to host)"
+  "why": "no answer (timed out)"
  },
  "http://103.154.3.101:5001/live/961.m3u8": {
   "checked": "2026-12-16",
@@ -21,7 +21,7 @@
   "fail_days": 74,
   "last": "dead",
   "last_fail_day": "2026-12-16",
-  "why": "can't connect ([Errno 113] No route to host)"
+  "why": "no answer (timed out)"
  },
  "http://103.253.74.210:7070/stream/124/index.m3u8": {
   "checked": "2026-12-16",
@@ -103,20 +103,20 @@
  "http://138.59.177.78:9999/play/a0gg/index.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
-  "fail_days": 0,
-  "last": "ok",
-  "last_fail_day": "2026-10-27",
+  "fail_days": 1,
+  "last": "dead",
+  "last_fail_day": "2026-12-16",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 404"
  },
  "http://138.59.177.78:9999/play/a0gl/index.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
-  "fail_days": 0,
-  "last": "ok",
-  "last_fail_day": "2026-10-27",
+  "fail_days": 1,
+  "last": "dead",
+  "last_fail_day": "2026-12-16",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 404"
  },
  "http://144.217.14.88/hls/hope4life.m3u8": {
   "checked": "2026-12-16",
@@ -232,28 +232,29 @@
  "http://168.228.44.241:9997/play/a07u/index.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
-  "fail_days": 0,
-  "last": "ok",
+  "fail_days": 1,
+  "last": "dead",
+  "last_fail_day": "2026-12-16",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "no answer (timed out)"
  },
  "http://168.228.44.241:9997/play/a09d/index.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
-  "fail_days": 0,
-  "last": "ok",
-  "last_fail_day": "2026-11-01",
+  "fail_days": 1,
+  "last": "dead",
+  "last_fail_day": "2026-12-16",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "no answer (timed out)"
  },
  "http://168.228.44.241:9997/play/a09e/index.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
-  "fail_days": 0,
-  "last": "ok",
-  "last_fail_day": "2026-11-01",
+  "fail_days": 1,
+  "last": "dead",
+  "last_fail_day": "2026-12-16",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "no answer (timed out)"
  },
  "http://168.228.44.241:9998/play/a0dz/index.m3u8": {
   "checked": "2026-12-16",
@@ -317,7 +318,7 @@
   "fail_days": 74,
   "last": "dead",
   "last_fail_day": "2026-12-16",
-  "why": "can't connect ([Errno 113] No route to host)"
+  "why": "no answer (timed out)"
  },
  "http://185.246.209.113/T+E/index.m3u8": {
   "checked": "2026-12-16",
@@ -433,7 +434,7 @@
   "fail_days": 5,
   "last": "dead",
   "last_fail_day": "2026-12-16",
-  "why": "can't connect ([Errno 113] No route to host)"
+  "why": "no answer (timed out)"
  },
  "http://212.5.144.156/disneyjr/index.m3u8": {
   "checked": "2026-12-16",
@@ -1401,9 +1402,9 @@
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "http://rezofoot.tv/NBATV/index.m3u8": {
   "checked": "2026-12-16",
@@ -1469,7 +1470,7 @@
   "last": "dead",
   "last_fail_day": "2026-12-16",
   "last_ok": "2026-12-02",
-  "why": "can't connect ([Errno 113] No route to host)"
+  "why": "no answer (timed out)"
  },
  "http://stream.pardesitv.online/pardesi/index.m3u8": {
   "checked": "2026-12-16",
@@ -1975,11 +1976,11 @@
  "https://2-fss-2.streamhoster.com/pl_120/206508-3261972-1/playlist.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
-  "fail_days": 0,
-  "last": "ok",
-  "last_fail_day": "2026-11-22",
+  "fail_days": 1,
+  "last": "dead",
+  "last_fail_day": "2026-12-16",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 404"
  },
  "https://2-fss-2.streamhoster.com/pl_120/206858-4404552-1/playlist.m3u8": {
   "checked": "2026-12-16",
@@ -2723,7 +2724,7 @@
   "last": "dead",
   "last_fail_day": "2026-12-16",
   "last_ok": "2026-12-02",
-  "why": "can't connect ([Errno 113] No route to host)"
+  "why": "no answer (timed out)"
  },
  "https://627bb251f23c7.streamlock.net:444/Alientoenvivo/Alientoenvivo/playlist.m3u8": {
   "checked": "2026-12-16",
@@ -4312,10 +4313,11 @@
  "https://amg00218-wptenterprisesi-worldpokertour-vizious-higoh.amagi.tv/playlist/amg00218-wptenterprisesi-worldpokertour-vizious/playlist.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
-  "fail_days": 0,
-  "last": "ok",
+  "fail_days": 1,
+  "last": "dead",
+  "last_fail_day": "2026-12-16",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "can't connect ([Errno -2] Name or service not known)"
  },
  "https://amg00218-wptenterprisesi-worldpokertour-xumo-us.amagi.tv/playlist.m3u8": {
   "checked": "2026-12-16",
@@ -6728,9 +6730,9 @@
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200 application/vnd.apple.mpegurl"
+  "why": "HTTP 403"
  },
  "https://brightstar-arabic-pull-secure.akamaized.net/brightstararabic/stream.m3u8": {
   "checked": "2026-12-16",
@@ -6831,9 +6833,9 @@
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://buzzr-vizio.amagi.tv/playlist.m3u8": {
   "checked": "2026-12-16",
@@ -6940,9 +6942,9 @@
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://castus-vod-dev.s3.amazonaws.com/vod_clients/akaku/live/ch1/video.m3u8": {
   "checked": "2026-12-16",
@@ -8190,9 +8192,9 @@
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NTIiLCJjaGFpbiI6InIyIiwidHMiOjE3OTQ4Njc4ODI0MDR9": {
   "checked": "2026-12-16",
@@ -8201,16 +8203,16 @@
   "last": "dead",
   "last_fail_day": "2026-12-16",
   "last_ok": "2026-12-15",
-  "why": "HTTP 502"
+  "why": "HTTP 503"
  },
  "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiI2NjUiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjIxN18xODFfOTVfMTMyXzEzMzkiLCJ0cyI6MTc5NjkzMzM0NTkwMH0": {
   "checked": "2026-12-16",
   "dead": false,
-  "fail_days": 1,
-  "last": "dead",
+  "fail_days": 0,
+  "last": "ok",
   "last_fail_day": "2026-12-16",
-  "last_ok": "2026-12-15",
-  "why": "HTTP 503"
+  "last_ok": "2026-12-16",
+  "why": "HTTP 200"
  },
  "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIyOTgiLCJjaGFpbiI6InIyIiwiZWdyZXNzSWQiOiIxOTVfNjNfMTlfMjUwXzEzMzkiLCJ0cyI6MTc5NjkzMzAxOTc3NH0": {
   "checked": "2026-12-16",
@@ -8219,7 +8221,7 @@
   "last": "dead",
   "last_fail_day": "2026-12-16",
   "last_ok": "2026-12-15",
-  "why": "no answer (timed out)"
+  "why": "HTTP 503"
  },
  "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMDEiLCJjaGFpbiI6InIyIiwidHMiOjE3OTUzODk4NjYzODB9": {
   "checked": "2026-12-16",
@@ -8228,7 +8230,7 @@
   "last": "dead",
   "last_fail_day": "2026-12-16",
   "last_ok": "2026-12-15",
-  "why": "no answer (timed out)"
+  "why": "HTTP 503"
  },
  "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5Mjg0MjkzMDB9": {
   "checked": "2026-12-16",
@@ -8237,7 +8239,7 @@
   "last": "dead",
   "last_fail_day": "2026-12-16",
   "last_ok": "2026-12-15",
-  "why": "no answer (timed out)"
+  "why": "HTTP 503"
  },
  "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzMTQiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6ImIybWlycm9yIiwidHMiOjE3OTY5MjgzNDQ3OTB9": {
   "checked": "2026-12-16",
@@ -8246,7 +8248,7 @@
   "last": "dead",
   "last_fail_day": "2026-12-16",
   "last_ok": "2026-12-15",
-  "why": "no answer (timed out)"
+  "why": "HTTP 503"
  },
  "https://chunk.tvnow247.today/api/proxy/playlist?token=eyJjaGFubmVsSWQiOiIzODkiLCJjaGFpbiI6ImNhc3QiLCJlZ3Jlc3NJZCI6IjE5NV82M18zXzYzXzEzMzkiLCJ0cyI6MTc5NjkzMzY5NTk4MX0": {
   "checked": "2026-12-16",
@@ -8398,9 +8400,9 @@
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://connection3-ent-nz.samsung.wurl.tv/playlist.m3u8": {
   "checked": "2026-12-16",
@@ -11119,9 +11121,9 @@
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://itiswrittentv.akamaized.net/xR8gyATuHMVx69u9G79DXnpNRL/playlist.m3u8": {
   "checked": "2026-12-16",
@@ -17245,10 +17247,11 @@
  "https://mmn1.b-cdn.net/hls/MMN-HLS.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
-  "fail_days": 0,
-  "last": "ok",
+  "fail_days": 1,
+  "last": "dead",
+  "last_fail_day": "2026-12-16",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 404"
  },
  "https://mst3k-roku.amagi.tv/playlist.m3u8": {
   "checked": "2026-12-16",
@@ -17423,11 +17426,11 @@
  "https://nbculocallive.akamaized.net/hls/live/2037498/miami/stream1/master.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
-  "fail_days": 0,
-  "last": "ok",
-  "last_fail_day": "2026-12-15",
+  "fail_days": 1,
+  "last": "dead",
+  "last_fail_day": "2026-12-16",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 503"
  },
  "https://newidco-babysharktv-1-eu.rakuten.wurl.tv/playlist.m3u8": {
   "checked": "2026-12-16",
@@ -17503,12 +17506,12 @@
  },
  "https://norcast-weather.streamology.live/api/v1/streams/c1b5b114698e1ad4687153c4402d5ef0/live.m3u8": {
   "checked": "2026-12-16",
-  "dead": true,
-  "fail_days": 3,
-  "last": "dead",
+  "dead": false,
+  "fail_days": 0,
+  "last": "ok",
   "last_fail_day": "2026-12-16",
-  "last_ok": "2026-12-13",
-  "why": "HTTP 404"
+  "last_ok": "2026-12-16",
+  "why": "HTTP 200 application/vnd.apple.mpegurl"
  },
  "https://nosey-intl-1-samsungau.amagi.tv/playlist.m3u8": {
   "checked": "2026-12-16",
@@ -18429,11 +18432,11 @@
  "https://ranapkz.site/RANAPKX73/MAXCDN9/play.php?id=936778": {
   "checked": "2026-12-16",
   "dead": false,
-  "fail_days": 1,
-  "last": "dead",
+  "fail_days": 0,
+  "last": "ok",
   "last_fail_day": "2026-12-16",
-  "last_ok": "2026-12-15",
-  "why": "web page instead of a stream"
+  "last_ok": "2026-12-16",
+  "why": "HTTP 200"
  },
  "https://rarelivetv8080.neocities.org/USA_KARTOON_CHANNEL/index.m3u8": {
   "checked": "2026-12-16",
@@ -18549,115 +18552,115 @@
   "checked": "2026-12-16",
   "dead": true,
   "fail_days": 3,
-  "last": "dead",
+  "last": "blocked",
   "last_fail_day": "2026-12-16",
-  "why": "HTTP 502"
+  "why": "HTTP 403"
  },
  "https://reflect-aurora.cablecast.tv/live-8/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200 application/vnd.apple.mpegurl"
+  "why": "HTTP 403"
  },
  "https://reflect-batv.cablecast.tv/live-3/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": true,
   "fail_days": 2,
-  "last": "dead",
+  "last": "blocked",
   "last_fail_day": "2026-12-16",
   "last_ok": "2026-11-21",
-  "why": "HTTP 503"
+  "why": "HTTP 403"
  },
  "https://reflect-batv.cablecast.tv/live-5/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": true,
   "fail_days": 2,
-  "last": "dead",
+  "last": "blocked",
   "last_fail_day": "2026-12-16",
   "last_ok": "2026-11-21",
-  "why": "HTTP 503"
+  "why": "HTTP 403"
  },
  "https://reflect-bayarea.cablecast.tv/live-5/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200 application/vnd.apple.mpegurl"
+  "why": "HTTP 403"
  },
  "https://reflect-bayarea.cablecast.tv/live-6/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200 application/vnd.apple.mpegurl"
+  "why": "HTTP 403"
  },
  "https://reflect-broadcast-psdschools.cablecast.tv/live-6/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": true,
   "fail_days": 3,
-  "last": "dead",
+  "last": "blocked",
   "last_fail_day": "2026-12-16",
-  "why": "HTTP 502"
+  "why": "HTTP 403"
  },
  "https://reflect-brookline-interactive-group.cablecast.tv/live-4/live/stream-1/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-brookline-interactive-group.cablecast.tv/live-5/live/stream-2/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-13/live/stream-1/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-channel18vod-springfield-il-us.cablecast.tv/live-16/live/stream-4/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-channel36-la.cablecast.tv/live-3/live/stream-1/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-cityofloveland-co.cablecast.tv/live-3/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200 application/vnd.apple.mpegurl"
+  "why": "HTTP 403"
  },
  "https://reflect-collier-countyboc.cablecast.tv/live-4/live/stream-1/live.m3u8": {
   "checked": "2026-12-16",
   "dead": true,
   "fail_days": 3,
-  "last": "dead",
+  "last": "blocked",
   "last_fail_day": "2026-12-16",
-  "why": "HTTP 500"
+  "why": "HTTP 403"
  },
  "https://reflect-communitytv.cablecast.tv/live-3/live/stream-1/live.m3u8": {
   "checked": "2026-12-16",
@@ -18687,417 +18690,417 @@
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200 application/vnd.apple.mpegurl"
+  "why": "HTTP 403"
  },
  "https://reflect-creatv.cablecast.tv/live-13/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200 application/vnd.apple.mpegurl"
+  "why": "HTTP 403"
  },
  "https://reflect-creatv.cablecast.tv/live-14/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200 application/vnd.apple.mpegurl"
+  "why": "HTTP 403"
  },
  "https://reflect-creatv.cablecast.tv/live-16/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200 application/vnd.apple.mpegurl"
+  "why": "HTTP 403"
  },
  "https://reflect-creatv.cablecast.tv/live-19/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200 application/vnd.apple.mpegurl"
+  "why": "HTTP 403"
  },
  "https://reflect-detroit-vod.cablecast.tv/live-10/live/stream-5/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-detroit-vod.cablecast.tv/live-2/live/stream-6/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-detroit-vod.cablecast.tv/live-3/live/stream-3/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-detroit-vod.cablecast.tv/live-9/live/stream-4/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-fairfield-ca.cablecast.tv/live-8/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200 application/vnd.apple.mpegurl"
+  "why": "HTTP 403"
  },
  "https://reflect-fcpublicmedia.cablecast.tv/live-5/live/stream-1/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-golden-co.cablecast.tv/live-3/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": true,
   "fail_days": 3,
-  "last": "dead",
+  "last": "blocked",
   "last_fail_day": "2026-12-16",
-  "why": "HTTP 502"
+  "why": "HTTP 403"
  },
  "https://reflect-greater-clackamas-county-tv.cablecast.tv/live-7/live/stream-4/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-gtv6-glendale.cablecast.tv/live-2/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200 application/vnd.apple.mpegurl"
+  "why": "HTTP 403"
  },
  "https://reflect-hktv.cablecast.tv/live-3/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200 application/vnd.apple.mpegurl"
+  "why": "HTTP 403"
  },
  "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-1/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-2/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-hudsonctv.cablecast.tv/live-26/live/stream-5/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-huntingtonbeach.cablecast.tv/live-4/live/stream-1/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-jacksonville.cablecast.tv/live-8/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200 application/vnd.apple.mpegurl"
+  "why": "HTTP 403"
  },
  "https://reflect-kcat-live.cablecast.tv/live-2/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200 application/vnd.apple.mpegurl"
+  "why": "HTTP 403"
  },
  "https://reflect-lakefront-leesburgflorida.cablecast.tv/live-6/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": true,
   "fail_days": 3,
-  "last": "dead",
+  "last": "blocked",
   "last_fail_day": "2026-12-16",
-  "why": "HTTP 502"
+  "why": "HTTP 403"
  },
  "https://reflect-losangeles.cablecast.tv/live-3/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": true,
   "fail_days": 3,
-  "last": "dead",
+  "last": "blocked",
   "last_fail_day": "2026-12-16",
-  "why": "HTTP 500"
+  "why": "HTTP 403"
  },
  "https://reflect-mcsb-vod.cablecast.tv/live-16/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": true,
   "fail_days": 3,
-  "last": "dead",
+  "last": "blocked",
   "last_fail_day": "2026-12-16",
-  "why": "HTTP 502"
+  "why": "HTTP 403"
  },
  "https://reflect-monroe-mi-ci.cablecast.tv/live-1/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-monroe-public-access.cablecast.tv/live-3/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-monroe-public-access.cablecast.tv/live-4/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-montgomerycommunitymedia.cablecast.tv/live-11/live/stream-4/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-montgomerycommunitymedia.cablecast.tv/live-8/live/stream-3/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-npa.cablecast.tv/live-6/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": true,
   "fail_days": 3,
-  "last": "dead",
+  "last": "blocked",
   "last_fail_day": "2026-12-16",
-  "why": "HTTP 502"
+  "why": "HTTP 403"
  },
  "https://reflect-npa.cablecast.tv/live-8/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": true,
   "fail_days": 3,
-  "last": "dead",
+  "last": "blocked",
   "last_fail_day": "2026-12-16",
-  "why": "HTTP 502"
+  "why": "HTTP 403"
  },
  "https://reflect-npa.cablecast.tv/live-9/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": true,
   "fail_days": 3,
-  "last": "dead",
+  "last": "blocked",
   "last_fail_day": "2026-12-16",
-  "why": "HTTP 502"
+  "why": "HTTP 403"
  },
  "https://reflect-pomona.cablecast.tv/live-1/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": true,
   "fail_days": 3,
-  "last": "dead",
+  "last": "blocked",
   "last_fail_day": "2026-12-16",
-  "why": "HTTP 502"
+  "why": "HTTP 403"
  },
  "https://reflect-scvtv.cablecast.tv/live-2/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-stlucie-ps-fl.cablecast.tv/live-1/live/stream-1/WIFI-1896k-720p.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-stream-bronxnet.cablecast.tv/live-10/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": true,
   "fail_days": 3,
-  "last": "dead",
+  "last": "blocked",
   "last_fail_day": "2026-12-16",
-  "why": "HTTP 502"
+  "why": "HTTP 403"
  },
  "https://reflect-stream-bronxnet.cablecast.tv/live-16/live/stream-1/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-stream-bronxnet.cablecast.tv/live-18/live/stream-7/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-stream-bronxnet.cablecast.tv/live-19/live/stream-2/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-stream-bronxnet.cablecast.tv/live-7/live/stream-3/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-stream-bronxnet.cablecast.tv/live-8/live/stream-4/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-tacm.cablecast.tv/live-3/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-tampa-bay-community.cablecast.tv/live-16/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200 application/vnd.apple.mpegurl"
+  "why": "HTTP 403"
  },
  "https://reflect-temecula.cablecast.tv/live-2/live/stream-1/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-thornton.cablecast.tv/live-4/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200 application/vnd.apple.mpegurl"
+  "why": "HTTP 403"
  },
  "https://reflect-tuolumne.cablecast.tv/live-3/live/stream-1/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-1/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-2/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-vod-cmac.cablecast.tv/live-11/live/stream-3/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-vod-fcgov.cablecast.tv/live-9/live/stream-1/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://reflect-vsctv.cablecast.tv/live-3/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200 application/vnd.apple.mpegurl"
+  "why": "HTTP 403"
  },
  "https://reflect-watchkfon-fontana.cablecast.tv/live-3/live/live.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200 application/vnd.apple.mpegurl"
+  "why": "HTTP 403"
  },
  "https://reflector.watchtstv.com/hls/livestream.m3u8": {
   "checked": "2026-12-16",
@@ -19427,11 +19430,11 @@
  "https://rpn.bozztv.com/gusa/gusa-tvstn/index.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
-  "fail_days": 1,
-  "last": "dead",
+  "fail_days": 0,
+  "last": "ok",
   "last_fail_day": "2026-12-16",
-  "last_ok": "2026-12-15",
-  "why": "HTTP 404"
+  "last_ok": "2026-12-16",
+  "why": "HTTP 200"
  },
  "https://rpn.bozztv.com/gusa/gusa-tvstravel/index.m3u8": {
   "checked": "2026-12-16",
@@ -19679,47 +19682,47 @@
  "https://securestream11.champds.com/LIVE/AtlantaGALIVE/AtlantaGALIVE.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
-  "fail_days": 1,
-  "last": "dead",
+  "fail_days": 0,
+  "last": "ok",
   "last_fail_day": "2026-12-16",
-  "last_ok": "2026-12-15",
-  "why": "no answer (timed out)"
+  "last_ok": "2026-12-16",
+  "why": "HTTP 200"
  },
  "https://securestream11.champds.com/LIVE/FultonCoGALIVE/FultonCoGALIVE.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
-  "fail_days": 1,
-  "last": "dead",
+  "fail_days": 0,
+  "last": "ok",
   "last_fail_day": "2026-12-16",
-  "last_ok": "2026-12-15",
-  "why": "no answer (timed out)"
+  "last_ok": "2026-12-16",
+  "why": "HTTP 200"
  },
  "https://securestream11.champds.com/LIVE/GilletteWYLIVE/GilletteWYLIVE.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
-  "fail_days": 1,
-  "last": "dead",
+  "fail_days": 0,
+  "last": "ok",
   "last_fail_day": "2026-12-16",
-  "last_ok": "2026-12-15",
-  "why": "no answer (timed out)"
+  "last_ok": "2026-12-16",
+  "why": "HTTP 200"
  },
  "https://securestream11.champds.com/LIVE/GilletteWYLIVE2/GilletteWYLIVE2.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
-  "fail_days": 1,
-  "last": "dead",
+  "fail_days": 0,
+  "last": "ok",
   "last_fail_day": "2026-12-16",
-  "last_ok": "2026-12-15",
-  "why": "no answer (timed out)"
+  "last_ok": "2026-12-16",
+  "why": "HTTP 200"
  },
  "https://securestream11.champds.com/LIVE/GilletteWYLIVE3/GilletteWYLIVE3.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
-  "fail_days": 1,
-  "last": "dead",
+  "fail_days": 0,
+  "last": "ok",
   "last_fail_day": "2026-12-16",
-  "last_ok": "2026-12-15",
-  "why": "no answer (timed out)"
+  "last_ok": "2026-12-16",
+  "why": "HTTP 200"
  },
  "https://securestream9.champds.com/LIVE/RockyHillCTLIVE/RockyHillCTLIVE.m3u8": {
   "checked": "2026-12-16",
@@ -20094,12 +20097,12 @@
  },
  "https://stream.diyatvinc.com/diya.m3u8": {
   "checked": "2026-12-16",
-  "dead": true,
-  "fail_days": 2,
-  "last": "dead",
+  "dead": false,
+  "fail_days": 0,
+  "last": "ok",
   "last_fail_day": "2026-12-16",
-  "last_ok": "2026-12-14",
-  "why": "no answer (timed out)"
+  "last_ok": "2026-12-16",
+  "why": "HTTP 200"
  },
  "https://stream.ottlive.co.in/primeasia/index.m3u8": {
   "checked": "2026-12-16",
@@ -20229,11 +20232,11 @@
  "https://streamer1.connectto.com/AABC_WEB_1201/index.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
-  "fail_days": 0,
-  "last": "ok",
-  "last_fail_day": "2026-12-11",
+  "fail_days": 1,
+  "last": "dead",
+  "last_fail_day": "2026-12-16",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 503"
  },
  "https://streamer1.connectto.com/AMGA_WEB_1202/playlist.m3u8": {
   "checked": "2026-12-16",
@@ -20273,12 +20276,12 @@
  },
  "https://streamer1.streamhost.org/salive/logoskidsH/playlist.m3u8": {
   "checked": "2026-12-16",
-  "dead": true,
-  "fail_days": 5,
-  "last": "dead",
+  "dead": false,
+  "fail_days": 0,
+  "last": "ok",
   "last_fail_day": "2026-12-16",
-  "last_ok": "2026-12-11",
-  "why": "HTTP 404"
+  "last_ok": "2026-12-16",
+  "why": "HTTP 200"
  },
  "https://streamer12.vdn.dstreamone.net/carishowtime/showtime/chunks.m3u8": {
   "checked": "2026-12-16",
@@ -20445,11 +20448,11 @@
  "https://streamyes.alsolnet.com/quebuenaatlanta/live/index.m3u8": {
   "checked": "2026-12-16",
   "dead": true,
-  "fail_days": 66,
-  "last": "blocked",
-  "last_fail_day": "2026-12-15",
+  "fail_days": 67,
+  "last": "dead",
+  "last_fail_day": "2026-12-16",
   "last_ok": "2026-10-04",
-  "why": "HTTP 403"
+  "why": "HTTP 404"
  },
  "https://ta-sg1.vidinfra.com/ta-sg1/97bf70b4-9756-4e85-9012-11a984082df0/master.m3u8": {
   "checked": "2026-12-16",
@@ -21187,9 +21190,9 @@
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "blocked",
-  "last_ok": "2026-12-15",
-  "why": "HTTP 403"
+  "last": "ok",
+  "last_ok": "2026-12-16",
+  "why": "HTTP 200"
  },
  "https://uni6rtmp.tulix.tv/nrbnetwork/myStream.sdp/playlist.m3u8": {
   "checked": "2026-12-16",
@@ -21599,9 +21602,9 @@
   "checked": "2026-12-16",
   "dead": false,
   "fail_days": 0,
-  "last": "ok",
+  "last": "blocked",
   "last_ok": "2026-12-16",
-  "why": "HTTP 200"
+  "why": "HTTP 403"
  },
  "https://wire2fish-klowdtv.amagi.tv/playlist.m3u8": {
   "checked": "2026-12-16",
@@ -21798,11 +21801,11 @@
  "https://www.woxtv.net/senal/woxtv.m3u8": {
   "checked": "2026-12-16",
   "dead": false,
-  "fail_days": 1,
-  "last": "dead",
+  "fail_days": 0,
+  "last": "ok",
   "last_fail_day": "2026-12-16",
-  "last_ok": "2026-12-15",
-  "why": "web page instead of a stream"
+  "last_ok": "2026-12-16",
+  "why": "HTTP 200"
  },
  "https://xplore-vizio.amagi.tv/playlist.m3u8": {
   "checked": "2026-12-16",
@@ -21948,6 +21951,6 @@
   "fail_days": 5,
   "last": "dead",
   "last_fail_day": "2026-12-16",
-  "why": "can't connect ([Errno 111] Connection refused)"
+  "why": "no answer (timed out)"
  }
 }
