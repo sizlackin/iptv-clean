@@ -40,8 +40,8 @@
   "failures": 0
  },
  "https://champaignil.gov/wp-content/uploads/2011/06/cgtv-page-logo.jpg": {
-  "checked": "2026-12-22",
-  "failures": 21
+  "checked": "2026-12-23",
+  "failures": 22
  },
  "https://cricket.willow.tv/_nuxt/img/willow_blue_logo.362ed8e.png": {
   "checked": "2026-12-17",
@@ -325,10 +325,6 @@
  },
  "https://i.imgur.com/1yYlLZg.png": {
   "checked": "2026-12-18",
-  "failures": 0
- },
- "https://i.imgur.com/2248nxX.png": {
-  "checked": "2026-12-17",
   "failures": 0
  },
  "https://i.imgur.com/26uv1ww.png": {
@@ -848,10 +844,6 @@
   "failures": 0
  },
  "https://i.imgur.com/9EWffqx.png": {
-  "checked": "2026-12-17",
-  "failures": 0
- },
- "https://i.imgur.com/9F7VYDM.png": {
   "checked": "2026-12-17",
   "failures": 0
  },
@@ -1595,10 +1587,6 @@
   "checked": "2026-12-17",
   "failures": 0
  },
- "https://i.imgur.com/KbmXdjm.png": {
-  "checked": "2026-12-17",
-  "failures": 0
- },
  "https://i.imgur.com/KeELZ1Y.png": {
   "checked": "2026-12-17",
   "failures": 0
@@ -1616,10 +1604,6 @@
   "failures": 0
  },
  "https://i.imgur.com/Kkcp9Bk.png": {
-  "checked": "2026-12-17",
-  "failures": 0
- },
- "https://i.imgur.com/Ko4m4iw.png": {
   "checked": "2026-12-17",
   "failures": 0
  },
@@ -2491,10 +2475,6 @@
   "checked": "2026-12-17",
   "failures": 0
  },
- "https://i.imgur.com/XRGioQX.png": {
-  "checked": "2026-12-17",
-  "failures": 0
- },
  "https://i.imgur.com/XRTfoSp.png": {
   "checked": "2026-12-17",
   "failures": 0
@@ -2832,10 +2812,6 @@
   "failures": 0
  },
  "https://i.imgur.com/czrTtNK.png": {
-  "checked": "2026-12-17",
-  "failures": 0
- },
- "https://i.imgur.com/d4xEiXX.png": {
   "checked": "2026-12-17",
   "failures": 0
  },
@@ -3340,10 +3316,6 @@
   "failures": 0
  },
  "https://i.imgur.com/lCpf5P1.png": {
-  "checked": "2026-12-17",
-  "failures": 0
- },
- "https://i.imgur.com/lKMYCkb.png": {
   "checked": "2026-12-17",
   "failures": 0
  },
@@ -4275,10 +4247,6 @@
   "checked": "2026-12-17",
   "failures": 0
  },
- "https://images.fubo.tv/channel-config-ui/station-logos/on-white/telemundo_al_dia_1000x1500_2x3_logo_300dpi_vertical_full_color_logo_xumo-3-copy.png": {
-  "checked": "2026-12-17",
-  "failures": 0
- },
  "https://images.fubo.tv/station_logos/maverick_black_cinema_c.png": {
   "checked": "2026-12-17",
   "failures": 0
@@ -5004,8 +4972,8 @@
   "failures": 0
  },
  "https://neotch.com/wp-content/uploads/2019/11/story1-e1756948119273-720x720.png": {
-  "checked": "2026-12-22",
-  "failures": 13
+  "checked": "2026-12-23",
+  "failures": 14
  },
  "https://new.opencaster.com/uploads/logos/logo_14_1752798826.png": {
   "checked": "2026-12-17",
@@ -5024,8 +4992,8 @@
   "failures": 0
  },
  "https://pickleballtv.com/wp-content/themes/bootscore-child-main/img/logo/full-logo.svg": {
-  "checked": "2026-12-22",
-  "failures": 32
+  "checked": "2026-12-23",
+  "failures": 33
  },
  "https://play-lh.googleusercontent.com/3716tvZCgzpIt-X1giV8jKwCdC8zwOI4eMUfO_ETWzNX6eGKIi2RiUK9a_fr6BCzjw": {
   "checked": "2026-12-21",
@@ -5120,8 +5088,8 @@
   "failures": 0
  },
  "https://retrovisionmia.com/assets/retrovision-logo-BHToA3lv.png": {
-  "checked": "2026-12-22",
-  "failures": 22
+  "checked": "2026-12-23",
+  "failures": 23
  },
  "https://spcity.org/ImageRepository/Document?documentID=4246": {
   "checked": "2026-12-17",
@@ -5296,7 +5264,7 @@
   "failures": 0
  },
  "https://upload.wikimedia.org/wikipedia/commons/f/fb/Get_TV_2023.png": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "failures": 0
  },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/DPel%C3%ADcula_2021.svg/960px-DPel%C3%ADcula_2021.svg.png": {
@@ -5316,11 +5284,11 @@
   "failures": 0
  },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Stingray_Djazz.png/960px-Stingray_Djazz.png": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "failures": 0
  },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/1/17/CTV_logo_2018.svg/960px-CTV_logo_2018.svg.png": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "failures": 0
  },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/OWN_2011_logo.svg/960px-OWN_2011_logo.svg.png": {
@@ -5328,7 +5296,7 @@
   "failures": 0
  },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Reelz.svg/960px-Reelz.svg.png": {
-  "checked": "2026-12-16",
+  "checked": "2026-12-23",
   "failures": 0
  },
  "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1e/LAFF_logo.png/960px-LAFF_logo.png": {
@@ -5684,8 +5652,8 @@
   "failures": 0
  },
  "https://www.samsung.com/us/smg/content/dam/s7/home/televisions-and-home-theater/tvs/tv-plus/all-channels/08182020/Wild%20N%20Out_190x190.png?raw=true": {
-  "checked": "2026-12-22",
-  "failures": 146
+  "checked": "2026-12-23",
+  "failures": 147
  },
  "https://www.stingray.com/wp-content/uploads/2023/12/stingray_zenlifebystingray_white.svg": {
   "checked": "2026-12-17",
@@ -5724,8 +5692,8 @@
   "failures": 0
  },
  "https://xstreamcp-assets-msp.streamready.in/assets/DISTROTV/LIVECHANNEL/666988e3bac4421ebc533621/images/logo_20231219_215208_70.png": {
-  "checked": "2026-12-22",
-  "failures": 146
+  "checked": "2026-12-23",
+  "failures": 147
  },
  "https://yt3.googleusercontent.com/CRP3YudPa55QypbDnIvuh3erLZTsn2HK8ESR-2fJFFiLJVf7US2CKQELCKK_UowmHA3wCjAdxg=s512-c-k-c0x00ffffff-no-rj": {
   "checked": "2026-12-17",
