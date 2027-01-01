@@ -166,11 +166,11 @@ http://23.237.104.106:8080/USA_HLN/index.m3u8
 https://cdn.live247stream.com/hyder/tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ILoveLucy.us@CA" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.pluto.tv%2Fchannels%2F63a2f1dda0d69700078b7cba%2FcolorLogoPNG.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Classic;Comedy" tvg-name="I Love Lucy CA",I Love Lucy CA
 https://jmp2.uk/plu-63a2f1dda0d69700078b7cba.m3u8
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBAFTDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2Fc%2Fcf%2FCurrent_Logo_of_Ici_Radio-Canada_T%25C3%25A9l%25C3%25A9_%25282016-present%2529.svg%2F960px-Current_Logo_of_Ici_Radio-Canada_T%25C3%25A9l%25C3%25A9_%25282016-present%2529.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Ici Radio-Canada Tele CBAFT-DT",Ici Radio-Canada Tele CBAFT-DT
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBAFTDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F25%2FICI_Acadie_logo_2018.svg%2F960px-ICI_Acadie_logo_2018.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Ici Radio-Canada Tele CBAFT-DT",Ici Radio-Canada Tele CBAFT-DT
 https://rcavlive.akamaized.net/hls/live/704014/cancbaft/master.m3u8
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBFTDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FpFCJGj4.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Ici Radio-Canada Tele CBFT-DT",Ici Radio-Canada Tele CBFT-DT
 https://rcavlive-dai.akamaized.net/hls/live/696614/cancbftprem/master.m3u8
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBKFTDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2Fc%2Fcf%2FCurrent_Logo_of_Ici_Radio-Canada_T%25C3%25A9l%25C3%25A9_%25282016-present%2529.svg%2F960px-Current_Logo_of_Ici_Radio-Canada_T%25C3%25A9l%25C3%25A9_%25282016-present%2529.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Ici Radio-Canada Tele CBKFT-DT",Ici Radio-Canada Tele CBKFT-DT
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBKFTDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fb%2Fb7%2FICI_Saskatchewan_logo_2018.svg%2F960px-ICI_Saskatchewan_logo_2018.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Ici Radio-Canada Tele CBKFT-DT",Ici Radio-Canada Tele CBKFT-DT
 https://rcavlive.akamaized.net/hls/live/704019/cancbkft/master.m3u8
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBLFTDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F1f798e8.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Ici Radio-Canada Tele CBLFT-DT",Ici Radio-Canada Tele CBLFT-DT
 https://rcavlive.akamaized.net/hls/live/704022/cancblft/master.m3u8
@@ -180,7 +180,7 @@ https://rcavlive.akamaized.net/hls/live/664046/cancboft/master.m3u8
 https://rcavlive.akamaized.net/hls/live/704017/cancbuft/master.m3u8
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBVTDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2Fc%2Fcf%2FCurrent_Logo_of_Ici_Radio-Canada_T%25C3%25A9l%25C3%25A9_%25282016-present%2529.svg%2F960px-Current_Logo_of_Ici_Radio-Canada_T%25C3%25A9l%25C3%25A9_%25282016-present%2529.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Ici Radio-Canada Tele CBVT-DT",Ici Radio-Canada Tele CBVT-DT
 https://rcavlive.akamaized.net/hls/live/664045/cancbvt/master.m3u8
-#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBWFTDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2Fc%2Fcf%2FCurrent_Logo_of_Ici_Radio-Canada_T%25C3%25A9l%25C3%25A9_%25282016-present%2529.svg%2F960px-Current_Logo_of_Ici_Radio-Canada_T%25C3%25A9l%25C3%25A9_%25282016-present%2529.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Ici Radio-Canada Tele CBWFT-DT",Ici Radio-Canada Tele CBWFT-DT
+#EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBWFTDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc8%2FICI_Manitoba_logo_2018.svg%2F960px-ICI_Manitoba_logo_2018.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Ici Radio-Canada Tele CBWFT-DT",Ici Radio-Canada Tele CBWFT-DT
 https://rcavlive.akamaized.net/hls/live/704018/cancbwft/master.m3u8
 #EXTINF:-1 tvg-id="IciRadioCanadaTele.ca@CBXFTDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FxN4Valg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Ici Radio-Canada Tele CBXFT-DT",Ici Radio-Canada Tele CBXFT-DT
 https://rcavlive.akamaized.net/hls/live/704020/cancbxft/master.m3u8
@@ -286,7 +286,7 @@ https://jmp2.uk/plu-654ca7f92c1d3300086b608c.m3u8
 https://live.ntdtv.com/mllive860/playlist.m3u8
 #EXTINF:-1 tvg-id="NTDTVCanada.us@West" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FiyFXcDy.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NTD TV Canada West",NTD TV Canada West
 https://live.ntdtv.com/cwlive220/playlist.m3u8
-#EXTINF:-1 tvg-id="NTV.ca@CJONDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FKQtQg5y.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NTV (Canada)",NTV (Canada)
+#EXTINF:-1 tvg-id="NTV.ca@CJONDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fb%2Fbd%2FCJON-TV.PNG&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NTV (Canada)",NTV (Canada)
 https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/playlist.m3u8
 #EXTINF:-1 tvg-id="NTVPlus.ca@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FYEUhPBv.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Undefined" tvg-name="NTV+",NTV+
 https://2-fss-1.streamhoster.com/pl_122/201748-1431018-1/chunklist.m3u8
@@ -598,13 +598,11 @@ https://jmp2.uk/plu-6452c77ed3fdde00080eb3a8.m3u8
 https://jmp2.uk/plu-5f4d86f519358a00072b978e.m3u8
 #EXTINF:-1 tvg-id="AasthaInternational.in@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fen%2Fthumb%2F8%2F86%2FAastha_international.png%2F960px-Aastha_international.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Religious" tvg-name="Aastha International",Aastha International
 https://aasthaott.akamaized.net/110923/smil:aasthausa.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="ABC.us@East" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FpvXZ8DX.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC",ABC
-http://23.237.104.27:8080/USA_ABC/index.m3u8
 #EXTINF:-1 tvg-id="ABC.us@KAAL" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FpvXZ8DX.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC KAAL",ABC KAAL
 https://amg01942-amg01942c6-stirr-us-10178.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ABC.us@KATC" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FpvXZ8DX.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC KATC",ABC KATC
 https://amg01438-amg01438c4-vizio-us-10920.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ABC.us@KEROTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FpvXZ8DX.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC KERO-TV",ABC KERO-TV
+#EXTINF:-1 tvg-id="ABC.us@KEROTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FCMANZWk.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC KERO-TV",ABC KERO-TV
 https://amg01438-amg01438c13-vizio-us-10921.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ABC.us@KGTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FpvXZ8DX.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC KGTV",ABC KGTV
 https://amg01438-amg01438c6-vizio-us-10897.playouts.now.amagi.tv/playlist.m3u8
@@ -612,9 +610,9 @@ https://amg01438-amg01438c6-vizio-us-10897.playouts.now.amagi.tv/playlist.m3u8
 https://amg01438-amg01438c3-vizio-us-10813.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ABC.us@KITV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2Fpj0O5nu.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC KITV",ABC KITV
 https://fuel-streaming-prod01.fuelmedia.io/v1/sem/c4067ddc-0e67-4928-b7ec-624481f721a6.m3u8
-#EXTINF:-1 tvg-id="ABC.us@KIVITV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FpvXZ8DX.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC KIVI-TV",ABC KIVI-TV
+#EXTINF:-1 tvg-id="ABC.us@KIVITV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fe%2Fe5%2FKIVI-TV_Idaho_News_6_logo.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC KIVI-TV",ABC KIVI-TV
 https://amg01438-amg01438c5-vizio-us-10929.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ABC.us@KMGHTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FpvXZ8DX.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC KMGH-TV",ABC KMGH-TV
+#EXTINF:-1 tvg-id="ABC.us@KMGHTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FMWvoICD.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC KMGH-TV",ABC KMGH-TV
 https://content.uplynk.com/channel/64ca339f04964a5e961c3207a7771bf1.m3u8
 #EXTINF:-1 tvg-id="ABC.us@KNXVTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FpvXZ8DX.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC KNXV-TV",ABC KNXV-TV
 https://amg01438-amg01438c7-vizio-us-10930.playouts.now.amagi.tv/playlist.m3u8
@@ -640,19 +638,19 @@ https://amg01438-amg01438c1-vizio-us-10865.playouts.now.amagi.tv/playlist.m3u8
 https://amg01438-amg01438c12-vizio-us-10904.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ABC.us@WFTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FpvXZ8DX.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC WFTV",ABC WFTV
 https://amg00327-coxmediagroup-wftvbreakingnews-vizious-bfgi2.amagi.tv/ts-eu-w1-n2/playlist/amg00327-coxmediagroup-wftvbreakingnews-vizious/playlist.m3u8
-#EXTINF:-1 tvg-id="ABC.us@WMARTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FpvXZ8DX.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC WMAR-TV",ABC WMAR-TV
+#EXTINF:-1 tvg-id="ABC.us@WMARTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fd%2Fdb%2F2_ABC_WMAR_Baltimore.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC WMAR-TV",ABC WMAR-TV
 https://amg01438-amg01438c22-vizio-us-10908.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ABC.us@WSBTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FpvXZ8DX.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC WSB-TV",ABC WSB-TV
+#EXTINF:-1 tvg-id="ABC.us@WSBTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F3%2F38%2FWSB-TV_2_logo.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC WSB-TV",ABC WSB-TV
 https://amg00327-coxmediagroup-wsbbreaking-vizious-lg4u0.amagi.tv/playlist/amg00327-coxmediagroup-wsbbreaking-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="ABC.us@WSOCTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FpvXZ8DX.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC WSOC-TV",ABC WSOC-TV
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-wsocbreaking-ono/playlist.m3u8
-#EXTINF:-1 tvg-id="ABC.us@WTVQDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FpvXZ8DX.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC WTVQ-DT",ABC WTVQ-DT
+#EXTINF:-1 tvg-id="ABC.us@WTVQDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FXIoBeja.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC WTVQ-DT",ABC WTVQ-DT
 https://townnews.g-mana.live/media/14d1fd2c-0548-4803-80ad-6657831a7981/main.m3u8
 #EXTINF:-1 tvg-id="ABC.us@WTXLTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FpvXZ8DX.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC WTXL-TV",ABC WTXL-TV
 https://amg01438-amg01438c38-vizio-us-10917.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="ABC.us@WWAY" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FpvXZ8DX.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC WWAY",ABC WWAY
 https://townnews.g-mana.live/media/027a05c7-43b6-49eb-ad10-a0c0f10a0754/main.m3u8
-#EXTINF:-1 tvg-id="ABC.us@WWSB" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FpvXZ8DX.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC WWSB",ABC WWSB
+#EXTINF:-1 tvg-id="ABC.us@WWSB" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FC6WKJwu.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC WWSB",ABC WWSB
 https://amg00312-amg00312c30-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c30-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-id="ABCNewsLive1.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F6%2F63%2FABC_News_Live_logo_2021.svg%2F960px-ABC_News_Live_logo_2021.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="News" tvg-name="ABC News Live 1",ABC News Live 1
 https://abcnews-livestreams.akamaized.net/out/v1/42a9b78d0a1f4b6599bbdfb1ae512bc4/abcn-live-01-cmaf-manifest/abcn-live-01-index.m3u8
@@ -1114,13 +1112,13 @@ https://fastly.live.brightcove.com/6380396819112/us-east-1/734546207001/eyJhbGci
 https://amg01438-amg01438c32-vizio-us-10898.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CBS.us@KCTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fee%2FCBS_logo_%25282020%2529.svg%2F960px-CBS_logo_%25282020%2529.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS KCTV",CBS KCTV
 https://amg00312-amg00312c41-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c41-amgplt0022/playlist.m3u8
-#EXTINF:-1 tvg-id="CBS.us@KIROTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fee%2FCBS_logo_%25282020%2529.svg%2F960px-CBS_logo_%25282020%2529.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS KIRO-TV",CBS KIRO-TV
+#EXTINF:-1 tvg-id="CBS.us@KIROTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FsuvT0TN.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS KIRO-TV",CBS KIRO-TV
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-kirobreaking-ono/playlist.m3u8
 #EXTINF:-1 tvg-id="CBS.us@KMOV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fstatic.wikia.nocookie.net%2Flogopedia%2Fimages%2F9%2F91%2FKMOV_%282023%29.svg%2Frevision%2Flatest%2Fscale-to-width-down%2F512&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS KMOV",CBS KMOV
 https://amg00312-amg00312c44-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c44-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-id="CBS.us@KMTVTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FE4PkyqN.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS KMTV-TV",CBS KMTV-TV
 https://amg01438-amg01438c9-vizio-us-10858.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="CBS.us@KOLDTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fee%2FCBS_logo_%25282020%2529.svg%2F960px-CBS_logo_%25282020%2529.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS KOLD-TV",CBS KOLD-TV
+#EXTINF:-1 tvg-id="CBS.us@KOLDTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F46%2FKOLD-TV_logo.svg%2F1920px-KOLD-TV_logo.svg.png%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Dthumbnail&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS KOLD-TV",CBS KOLD-TV
 https://amg00312-amg00312c49-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c49-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-id="CBS.us@KPAXTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F4%2F43%2FKPAX.png%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Dthumbnail_unscaled&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS KPAX-TV",CBS KPAX-TV
 https://amg01438-amg01438c14-vizio-us-10931.playouts.now.amagi.tv/playlist.m3u8
@@ -1130,7 +1128,7 @@ https://amg01438-amg01438c36-vizio-us-10859.playouts.now.amagi.tv/playlist.m3u8
 https://amg01438-amg01438c27-vizio-us-10895.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="CBS.us@KWCHDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fee%2FCBS_logo_%25282020%2529.svg%2F960px-CBS_logo_%25282020%2529.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS KWCH-DT",CBS KWCH-DT
 https://amg00312-amg00312c39-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c39-amgplt0022/playlist.m3u8
-#EXTINF:-1 tvg-id="CBS.us@KWTVDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fee%2FCBS_logo_%25282020%2529.svg%2F960px-CBS_logo_%25282020%2529.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS KWTV-DT",CBS KWTV-DT
+#EXTINF:-1 tvg-id="CBS.us@KWTVDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F1d%2FKWTV_9_logo_2010.svg%2F960px-KWTV_9_logo_2010.svg.png%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Dthumbnail&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS KWTV-DT",CBS KWTV-DT
 https://fuel-streaming-prod01.fuelmedia.io/v1/sem/e48409e7-672d-42f2-b5e0-ebb6744b0425.m3u8
 #EXTINF:-1 tvg-id="CBS.us@KZTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F03%2FKZTV_logo%252C_introduced_in_2021.svg%2F960px-KZTV_logo%252C_introduced_in_2021.svg.png%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Dthumbnail&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS KZTV",CBS KZTV
 https://content.uplynk.com/channel/d1f868588ae5476dadaeff450170a183.m3u8
@@ -1138,13 +1136,13 @@ https://content.uplynk.com/channel/d1f868588ae5476dadaeff450170a183.m3u8
 https://amg00312-amg00312c42-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c42-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-id="CBS.us@WCBITV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F5%2F50%2FWCBITVDT.png%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Dthumbnail_unscaled&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS WCBI-TV",CBS WCBI-TV
 https://townnews.g-mana.live/media/4efc62fa-ad0b-445c-a839-4d1e7636988e/main.m3u8
-#EXTINF:-1 tvg-id="CBS.us@WDBJ" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fee%2FCBS_logo_%25282020%2529.svg%2F960px-CBS_logo_%25282020%2529.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS WDBJ",CBS WDBJ
+#EXTINF:-1 tvg-id="CBS.us@WDBJ" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F1%2F19%2FWDBJ_%25282012%2529.svg%2F1920px-WDBJ_%25282012%2529.svg.png%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Dthumbnail&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS WDBJ",CBS WDBJ
 https://amg00312-amg00312c40-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c40-amgplt0022/playlist.m3u8
 #EXTINF:-1 tvg-id="CBS.us@WDEFTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fee%2FCBS_logo_%25282020%2529.svg%2F960px-CBS_logo_%25282020%2529.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS WDEF-TV",CBS WDEF-TV
 https://townnews.g-mana.live/media/a54a6409-5e91-46f0-9fee-06904c1fd094/main.m3u8
-#EXTINF:-1 tvg-id="CBS.us@WFSB" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fee%2FCBS_logo_%25282020%2529.svg%2F960px-CBS_logo_%25282020%2529.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS WFSB",CBS WFSB
+#EXTINF:-1 tvg-id="CBS.us@WFSB" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F38%2FWFSB_3D_logo.svg%2F960px-WFSB_3D_logo.svg.png%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Dthumbnail&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS WFSB",CBS WFSB
 https://amg00312-amg00312c55-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c55-amgplt0022/playlist.m3u8
-#EXTINF:-1 tvg-id="CBS.us@WHIOTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fee%2FCBS_logo_%25282020%2529.svg%2F960px-CBS_logo_%25282020%2529.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS WHIO-TV",CBS WHIO-TV
+#EXTINF:-1 tvg-id="CBS.us@WHIOTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F26%2FWHIO_7_%25282013%2529.svg%2F1920px-WHIO_7_%25282013%2529.svg.png%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Dthumbnail&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS WHIO-TV",CBS WHIO-TV
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-whiobreaking-ono/playlist.m3u8
 #EXTINF:-1 tvg-id="CBS.us@WJAXTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FTBjVU9L.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS WJAX-TV",CBS WJAX-TV
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-wjaxbreaking-ono/playlist.m3u8
@@ -1643,11 +1641,11 @@ https://live.field59.com/kbsi/kbsi1/playlist.m3u8
 https://amg00488-foxdigital-fox13seattlekcpq-vizious-a31ok.amagi.tv/playlist/amg00488-foxdigital-fox13seattlekcpq-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@KDFW" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimgx.fubo.tv%2Fstation_logos%2Ffox_c.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox KDFW",Fox KDFW
 https://amg00488-foxdigital-fox4dallaskdfw-vizious-g5zvc.amagi.tv/playlist/amg00488-foxdigital-fox4dallaskdfw-vizious/playlist.m3u8
-#EXTINF:-1 tvg-id="Fox.us@KMSPTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimgx.fubo.tv%2Fstation_logos%2Ffox_c.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox KMSP-TV",Fox KMSP-TV
+#EXTINF:-1 tvg-id="Fox.us@KMSPTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FHCfd9BV.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox KMSP-TV",Fox KMSP-TV
 https://amg00488-foxdigital-amg00488c8-vizio-us-904.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox9minneapoliskmsp-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@KPTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimgx.fubo.tv%2Fstation_logos%2Ffox_c.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox KPTV",Fox KPTV
 https://amg00312-amg00312c43-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c43-amgplt0022/playlist.m3u8
-#EXTINF:-1 tvg-id="Fox.us@KRIV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimgx.fubo.tv%2Fstation_logos%2Ffox_c.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox KRIV",Fox KRIV
+#EXTINF:-1 tvg-id="Fox.us@KRIV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FAZ8MWRp.jpg&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox KRIV",Fox KRIV
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-kriv-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@KSAZTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimgx.fubo.tv%2Fstation_logos%2Ffox_c.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox KSAZ-TV",Fox KSAZ-TV
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-ksaz-lgus/playlist.m3u8
@@ -1661,7 +1659,7 @@ https://amg00488-foxdigital-fox11losangeleskttv-vizious-a7b8z.amagi.tv/playlist/
 https://amg00488-foxdigital-fox2sanfranciscoktvu-vizious-cshim.amagi.tv/playlist/amg00488-foxdigital-fox2sanfranciscoktvu-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@KVVUTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimgx.fubo.tv%2Fstation_logos%2Ffox_c.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox KVVU-TV",Fox KVVU-TV
 https://amg00312-amg00312c57-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c57-amgplt0022/playlist.m3u8
-#EXTINF:-1 tvg-id="Fox.us@WAGATV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimgx.fubo.tv%2Fstation_logos%2Ffox_c.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox WAGA-TV",Fox WAGA-TV
+#EXTINF:-1 tvg-id="Fox.us@WAGATV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FDcZoeGw.jpg&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox WAGA-TV",Fox WAGA-TV
 https://amg00488-foxdigital-fox5atlantawaga-vizious-3m41r.amagi.tv/playlist/amg00488-foxdigital-fox5atlantawaga-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@WALATV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.ibb.co%2FxtfQ8tG5%2Ffox10news.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox WALA-TV",Fox WALA-TV
 https://amg00312-amg00312c36-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c36-amgplt0022/playlist.m3u8
@@ -1683,11 +1681,11 @@ https://amg00312-amg00312c31-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playli
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-witi-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@WJBK" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FEL9Bwtf.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox WJBK",Fox WJBK
 https://amg00488-foxdigital-fox2detroitwjbk-vizious-v1gln.amagi.tv/playlist/amg00488-foxdigital-fox2detroitwjbk-vizious/playlist.m3u8
-#EXTINF:-1 tvg-id="Fox.us@WNYW" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimgx.fubo.tv%2Fstation_logos%2Ffox_c.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox WNYW",Fox WNYW
+#EXTINF:-1 tvg-id="Fox.us@WNYW" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FzZd9Tkt.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox WNYW",Fox WNYW
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00488-foxdigital-wnyw-lgus/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@WOFL" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimgx.fubo.tv%2Fstation_logos%2Ffox_c.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox WOFL",Fox WOFL
 https://amg00488-foxdigital-fox35orlandowofl-vizious-i7zzw.amagi.tv/playlist/amg00488-foxdigital-fox35orlandowofl-vizious/playlist.m3u8
-#EXTINF:-1 tvg-id="Fox.us@WTTG" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimgx.fubo.tv%2Fstation_logos%2Ffox_c.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox WTTG",Fox WTTG
+#EXTINF:-1 tvg-id="Fox.us@WTTG" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FktLKla7.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox WTTG",Fox WTTG
 https://amg00488-foxdigital-fox5dcwttg-vizious-c0eh0.amagi.tv/playlist/amg00488-foxdigital-fox5dcwttg-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@WTVT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimgx.fubo.tv%2Fstation_logos%2Ffox_c.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox WTVT",Fox WTVT
 https://amg00488-foxdigital-fox13tampabaywtvt-vizious-xr5q9.amagi.tv/playlist/amg00488-foxdigital-fox13tampabaywtvt-vizious/playlist.m3u8
@@ -1733,7 +1731,7 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=978
 https://jmp2.uk/plu-580e87ff497c73ba2f321dd3.m3u8
 #EXTINF:-1 tvg-id="Fuse.us@East" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fc%2Fc2%2FFuse_Black_Logo_2017.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Entertainment" tvg-name="Fuse",Fuse
 http://23.237.104.106:8080/USA_FUSE/index.m3u8
-#EXTINF:-1 tvg-id="FX.us@East" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F4%2F4d%2FFX_International_logo.svg%2F960px-FX_International_logo.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Entertainment" tvg-name="FX (United States)",FX (United States)
+#EXTINF:-1 tvg-id="FX.us@East" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fcdn1.edgedatg.com%2Faws%2Fv2%2Ffxnow%2FConfig%2Fvideo%2F9093579%2F138c80c6dc73af87744353ee32f2fd18%2F284x160-Q75_138c80c6dc73af87744353ee32f2fd18.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Entertainment" tvg-name="FX (United States)",FX (United States)
 http://23.237.104.27:8080/USA_FX/index.m3u8
 #EXTINF:-1 tvg-id="FXX.us@East" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F3e%2FFXX_Logo.svg%2F960px-FXX_Logo.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Entertainment" tvg-name="FXX",FXX
 http://23.237.104.27:8080/USA_FXX/index.m3u8
@@ -1839,6 +1837,8 @@ https://amg02713-amg02713c11-amgplt0852.playout.now3.amagi.tv/ts-us-e2-n2/playli
 https://amg01446-blueantmediacan-haunttvaussam-samsungau-vcnai.amagi.tv/playlist/amg01446-blueantmediacan-haunttvaussam-samsungau/playlist.m3u8
 #EXTINF:-1 tvg-id="HBCUGOSports.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FTY6sx5W.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Sports" tvg-name="HBCU-GO Sports",HBCU-GO Sports
 https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
+#EXTINF:-1 tvg-id="HBO.us@East" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fd%2Fde%2FHBO_logo.svg%2F960px-HBO_logo.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Movies;Series" tvg-name="HBO (United States)",HBO (United States)
+http://tvsen7.aynascope.net/hbo/index.m3u8
 #EXTINF:-1 tvg-id="HBTV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FxADoSqE.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="HBTV",HBTV
 https://reflect-huntingtonbeach.cablecast.tv/live-4/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="HCTVEducationalAccessChannel.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FbVbpgiD.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Education" tvg-name="HCTV Educational Access Channel",HCTV Educational Access Channel
@@ -1913,7 +1913,7 @@ https://dos35knl8v49a.cloudfront.net/v1/food/samsungheadend_us/latest/main/hls/p
 https://jmp2.uk/plu-634f3011f4fff20007431641.m3u8
 #EXTINF:-1 tvg-id="iCarly.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.pluto.tv%2Fchannels%2F620ff46e0a576e0007dc2f89%2FcolorLogoPNG.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Series" tvg-name="iCarly",iCarly
 https://jmp2.uk/plu-6450209d939a5900084dba1d.m3u8
-#EXTINF:-1 tvg-id="iHolyfieldTV.us@WHPSCD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FGBeBWNR.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Undefined" tvg-name="iHolyfield TV WHPS-CD",iHolyfield TV WHPS-CD
+#EXTINF:-1 tvg-id="iHolyfieldTV.us@WHPSCD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FKW1iQ5W.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Undefined" tvg-name="iHolyfield TV WHPS-CD",iHolyfield TV WHPS-CD
 https://f-tx-edge-87.christianworldmedia.com/313watkins/mp4:313watkins/playlist.m3u8
 #EXTINF:-1 tvg-id="ImanTV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FVo6cEYi.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Religious" tvg-name="Iman TV",Iman TV
 https://live.relentlessinnovations.net:1936/imantv/imantv/playlist.m3u8
@@ -2357,17 +2357,17 @@ https://amg01438-amg01438c35-vizio-us-10899.playouts.now.amagi.tv/playlist.m3u8
 https://amg01438-amg01438c26-vizio-us-10902.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NBC.us@KXASTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FnxY84W5.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC KXAS-TV",NBC KXAS-TV
 https://d368vp0qqzvkid.cloudfront.net/11603/88889706/hls/master.m3u8?ads.xumo_channelId=88889706a&ads.xumo_ifaType=&ads.xumo_providerId=3831&ads.xumo_providerName=NBCNDAL
-#EXTINF:-1 tvg-id="NBC.us@WBTSCD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FnxY84W5.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WBTS-CD",NBC WBTS-CD
+#EXTINF:-1 tvg-id="NBC.us@WBTSCD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fc6%2FWBTS-LD_NBC_10_Boston_logo.png%2F960px-WBTS-LD_NBC_10_Boston_logo.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WBTS-CD",NBC WBTS-CD
 https://d368vp0qqzvkid.cloudfront.net/11603/88889713/hls/master.m3u8?ads.xumo_channelId=88889713a&ads.xumo_ifaType=&ads.xumo_providerId=3820&ads.xumo_providerName=NBCNBOS
-#EXTINF:-1 tvg-id="NBC.us@WGBATV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FnxY84W5.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WGBA-TV",NBC WGBA-TV
+#EXTINF:-1 tvg-id="NBC.us@WGBATV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FbzgfmRL.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WGBA-TV",NBC WGBA-TV
 https://amg01438-amg01438c31-vizio-us-10906.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NBC.us@WHECTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FnxY84W5.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WHEC-TV",NBC WHEC-TV
 https://amg01942-amg01942c4-stirr-us-10190.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="NBC.us@WJAR" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FnxY84W5.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WJAR",NBC WJAR
+#EXTINF:-1 tvg-id="NBC.us@WJAR" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F8f%2FWJAR_LOGO_NBC10_Solid_Calls_vert_blu.png%2F960px-WJAR_LOGO_NBC10_Solid_Calls_vert_blu.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WJAR",NBC WJAR
 https://pubads.g.doubleclick.net/ssai/event/kpannrCBQ5KwdV3Hag3Wog/master.m3u8
-#EXTINF:-1 tvg-id="NBC.us@WKYC" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FnxY84W5.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WKYC",NBC WKYC
+#EXTINF:-1 tvg-id="NBC.us@WKYC" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FzsZrW2K.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WKYC",NBC WKYC
 https://video.tegnaone.com/wkyc/live/v1/manifest/f9c1bf9ffd6ac86b6173a7c169ff6e3f4efbd693/WKYC-Production/d39cf8a9-40a6-4cba-85f7-6c9d633843b3/2.m3u8
-#EXTINF:-1 tvg-id="NBC.us@WMAQTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FnxY84W5.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WMAQ-TV",NBC WMAQ-TV
+#EXTINF:-1 tvg-id="NBC.us@WMAQTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2Fwblxisu.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WMAQ-TV",NBC WMAQ-TV
 https://d368vp0qqzvkid.cloudfront.net/11603/88889704/hls/master.m3u8?ads.xumo_channelId=88889704a&ads.xumo_ifaType=&ads.xumo_providerId=3818&ads.xumo_providerName=NBCNCHI
 #EXTINF:-1 tvg-id="NBC.us@WMCTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FnxY84W5.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WMC-TV",NBC WMC-TV
 https://amg00312-amg00312c58-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c58-amgplt0022/playlist.m3u8
@@ -2379,15 +2379,15 @@ https://d368vp0qqzvkid.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae04
 https://amg01942-amg01942c5-stirr-us-10184.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NBC.us@WPTVTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FnxY84W5.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WPTV-TV",NBC WPTV-TV
 https://amg01438-amg01438c2-vizio-us-10862.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="NBC.us@WPXI" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FnxY84W5.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WPXI",NBC WPXI
+#EXTINF:-1 tvg-id="NBC.us@WPXI" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FMNSBpDW.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WPXI",NBC WPXI
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/amg00327-coxmediagroup-wpxibreaking-ono/playlist.m3u8
 #EXTINF:-1 tvg-id="NBC.us@WSMVTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FnxY84W5.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WSMV-TV",NBC WSMV-TV
 https://amg00312-amg00312c45-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c45-amgplt0022/playlist.m3u8
-#EXTINF:-1 tvg-id="NBC.us@WTMJTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FnxY84W5.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WTMJ-TV",NBC WTMJ-TV
+#EXTINF:-1 tvg-id="NBC.us@WTMJTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FHC85eBq.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WTMJ-TV",NBC WTMJ-TV
 https://amg01438-amg01438c40-vizio-us-10892.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-id="NBC.us@WTVJ" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FnxY84W5.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WTVJ",NBC WTVJ
 https://nbculocallive.akamaized.net/hls/live/2037498/miami/stream1/master.m3u8
-#EXTINF:-1 tvg-id="NBC.us@WVIT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FnxY84W5.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WVIT",NBC WVIT
+#EXTINF:-1 tvg-id="NBC.us@WVIT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F3c%2FWVIT_Logo_2017.svg%2F960px-WVIT_Logo_2017.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WVIT",NBC WVIT
 https://d368vp0qqzvkid.cloudfront.net/11603/88889707/hls/master.m3u8?ads.xumo_channelId=88889707a&ads.xumo_ifaType=&ads.xumo_providerId=3832&ads.xumo_providerName=NBCNCT
 #EXTINF:-1 tvg-id="NBC.us@WWBT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FnxY84W5.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WWBT",NBC WWBT
 https://amg00312-amg00312c35-amgplt0022.playout.now3.amagi.tv/ts-us-e2-n2/playlist/amg00312-amg00312c35-amgplt0022/playlist.m3u8
@@ -2547,6 +2547,8 @@ https://live.feed.thepalmbeaches.tv/index.m3u8
 https://jmp2.uk/plu-5cb0cae7a461406ffe3f5213.m3u8
 #EXTINF:-1 tvg-id="ParamountPlusPicks.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.pluto.tv%2Fchannels%2F5ff8c708653d080007361b14%2FfeaturedImage.jpg&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Movies" tvg-name="Paramount+ Picks",Paramount+ Picks
 https://jmp2.uk/plu-5ff8c708653d080007361b14.m3u8
+#EXTINF:-1 tvg-id="ParamountPluswithShowtime.us@East" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F0%2F09%2FParamount%252B_with_Showtime_logo.svg%2F960px-Paramount%252B_with_Showtime_logo.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Movies;Series" tvg-name="Paramount+ with Showtime",Paramount+ with Showtime
+http://4.30.180.36:8420/showtime/index.m3u8?token=test
 #EXTINF:-1 tvg-id="ParsTV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FRQ5DzEE.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Pars TV",Pars TV
 https://parshls.wns.live/hls/stream.m3u8
 #EXTINF:-1 tvg-id="PascoTV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FCM91sME.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Legislative" tvg-name="Pasco TV",Pasco TV
@@ -2565,13 +2567,13 @@ https://pbcvideostreams1.pbc.gov/memfs/1af49f9a-6b90-4ec2-a640-7f65ceebed4a.m3u8
 https://jmp2.uk/plu-60d39387706fe50007fda8e8.m3u8
 #EXTINF:-1 tvg-id="PBS.us@East" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F8c8isLj.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Education" tvg-name="PBS",PBS
 https://pbs.lls.cdn.pbs.org/est/index.m3u8
-#EXTINF:-1 tvg-id="PBS.us@KCET" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F8c8isLj.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Education" tvg-name="PBS KCET",PBS KCET
+#EXTINF:-1 tvg-id="PBS.us@KCET" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fc%2Fcc%2FKCET_2021_logo.svg%2F960px-KCET_2021_logo.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Education" tvg-name="PBS KCET",PBS KCET
 https://kcetdt.lls.pbs.org/kcetdt-hls_720p.m3u8
-#EXTINF:-1 tvg-id="PBS.us@KETS" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F8c8isLj.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Education" tvg-name="PBS KETS",PBS KETS
+#EXTINF:-1 tvg-id="PBS.us@KETS" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FdNBZLtD.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Education" tvg-name="PBS KETS",PBS KETS
 https://ketsdt.lls.pbs.org/out/v1/03c094dbd7874a4a8c3fe9fb10081bdb/index.m3u8
-#EXTINF:-1 tvg-id="PBS.us@KHET" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F8c8isLj.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Education" tvg-name="PBS KHET",PBS KHET
+#EXTINF:-1 tvg-id="PBS.us@KHET" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FO5uOeQh.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Education" tvg-name="PBS KHET",PBS KHET
 https://khetdt.lls.pbs.org/out/v1/7ec7903413294b72bb64f83963d8ea9b/index.m3u8
-#EXTINF:-1 tvg-id="PBS.us@KMOSTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F8c8isLj.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Education" tvg-name="PBS KMOS-TV",PBS KMOS-TV
+#EXTINF:-1 tvg-id="PBS.us@KMOSTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F2W1XVCO.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Education" tvg-name="PBS KMOS-TV",PBS KMOS-TV
 https://hls-kmosdt.lls.cdn.pbs.org/hls/live/index.m3u8
 #EXTINF:-1 tvg-id="PBS.us@KQED" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F8c8isLj.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Education" tvg-name="PBS KQED",PBS KQED
 https://kqeddt2.lls.pbs.org/kqeddt2-hls.m3u8
@@ -2579,9 +2581,9 @@ https://kqeddt2.lls.pbs.org/kqeddt2-hls.m3u8
 https://kuondt.lls.pbs.org/out/v1/91d8b5ffc5c1453c8a621508a07749a6/index.m3u8
 #EXTINF:-1 tvg-id="PBS.us@KVIE" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F8c8isLj.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Education" tvg-name="PBS KVIE",PBS KVIE
 https://kviedt2.lls.pbs.org/kviedt2-hls.m3u8
-#EXTINF:-1 tvg-id="PBS.us@WEDQ" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F8c8isLj.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Education" tvg-name="PBS WEDQ",PBS WEDQ
+#EXTINF:-1 tvg-id="PBS.us@WEDQ" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FFfEebzW.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Education" tvg-name="PBS WEDQ",PBS WEDQ
 https://wedqdt4.lls.pbs.org/wedqdt4-hls.m3u8
-#EXTINF:-1 tvg-id="PBS.us@WJXT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F8c8isLj.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Education" tvg-name="PBS WJXT",PBS WJXT
+#EXTINF:-1 tvg-id="PBS.us@WJXT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FmrWo0P1.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Education" tvg-name="PBS WJXT",PBS WJXT
 https://dai.google.com/linear/hls/event/RDmbn03GRCOLNG1eetEKhg/master.m3u8
 #EXTINF:-1 tvg-id="PBS.us@WNJT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2F8c8isLj.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Education" tvg-name="PBS WNJT",PBS WNJT
 https://wnjtdt.lls.pbs.org/out/v1/e62efd8d4f92403996425fc389df0ffd/index.m3u8
@@ -3203,7 +3205,7 @@ https://fuel-streaming-prod01.fuelmedia.io/v1/sem/b29d27bb-88af-42d1-937a-5bdf76
 #EXTINF:-1 tvg-id="TMZ.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FeLIe7Va.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Entertainment" tvg-name="TMZ",TMZ
 https://pb-ryciga1q62u8o.akamaized.net/TMZ.m3u8
 #EXTINF:-1 tvg-id="TNT.us@East" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F24%2FTNT_Logo_2016.svg%2F960px-TNT_Logo_2016.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="TNT (United States)",TNT (United States)
-http://212.5.144.156/tnt/index.m3u8
+https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_3_1464000.m3u8
 #EXTINF:-1 tvg-id="TNT.us@West" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F24%2FTNT_Logo_2016.svg%2F960px-TNT_Logo_2016.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="TNT (United States) West",TNT (United States) West
 https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-id="TODAYAllDay.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FLhbQ8Mr.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="News" tvg-name="TODAY All Day",TODAY All Day
@@ -3248,6 +3250,8 @@ https://183.giatvcdn.com/giatvplayout7/giatv-208343/playlist.m3u8
 https://livestream.telvue.com/templeuni1/f7b44cfafd5c52223d5498196c8a2e7b.sdp/playlist.m3u8
 #EXTINF:-1 tvg-id="TV4.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FCRvQ6sF.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Legislative" tvg-name="TV4 (United States)",TV4 (United States)
 https://cdn3.wowza.com/5/UWpORHhLSEs5SkJs/bullheadcity/G0860_002/playlist.m3u8
+#EXTINF:-1 tvg-id="TVDaja.do@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fdajatv.com%2Fwp-content%2Fuploads%2F2021%2F09%2Flogo_daja_2.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="TV Daja",TV Daja
+https://stream1.28tv.online/DajaTVCanal48/index.m3u8
 #EXTINF:-1 tvg-id="TVHispanic.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FeThe0io.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="TV Hispanic",TV Hispanic
 https://livetv.305streamhd.com:3504/live/tvhispaniclive.m3u8
 #EXTINF:-1 tvg-id="TVLandDrama.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2Fy1rXIAS.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Movies" tvg-name="TV Land Drama",TV Land Drama
@@ -3338,7 +3342,7 @@ https://edge.enhdtv.com/unciontv/index.m3u8
 https://d3ify425qsio2d.cloudfront.net/playlist.m3u8
 #EXTINF:-1 tvg-id="UniMas.us@Central" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FLogo_UniM%25C3%25A1s_2021.svg%2F960px-Logo_UniM%25C3%25A1s_2021.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="UniMas Central",UniMas Central
 https://streaming.onnethn.com/UNIMAS/index.m3u8
-#EXTINF:-1 tvg-id="UniMas.us@KFTRDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FLogo_UniM%25C3%25A1s_2021.svg%2F960px-Logo_UniM%25C3%25A1s_2021.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="UniMas KFTR-DT",UniMas KFTR-DT
+#EXTINF:-1 tvg-id="UniMas.us@KFTRDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2Fe3Z2wzG.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="UniMas KFTR-DT",UniMas KFTR-DT
 https://streaming-live-fcdn.api.prd.univisionnow.com/kftr/kftr.isml/hls/kftr.m3u8
 #EXTINF:-1 tvg-id="UniMas.us@Mountain" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F3%2F34%2FLogo_UniM%25C3%25A1s_2021.svg%2F960px-Logo_UniM%25C3%25A1s_2021.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="UniMas Mountain",UniMas Mountain
 http://168.228.44.241:9997/play/a09e/index.m3u8
@@ -3361,7 +3365,7 @@ http://45.130.161.15:8000/play/a03f/index.m3u8
 http://45.130.161.15:8000/play/a03h/index.m3u8
 #EXTINF:-1 tvg-id="Univision.us@East" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Faf%2FLogo_Univision_2019.svg%2F960px-Logo_Univision_2019.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Univision",Univision
 https://streaming-live-fcdn.api.prd.univisionnow.com/unieast/unieast.isml/hls/unieast.m3u8
-#EXTINF:-1 tvg-id="Univision.us@KMEXDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Faf%2FLogo_Univision_2019.svg%2F960px-Logo_Univision_2019.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Univision KMEX-DT",Univision KMEX-DT
+#EXTINF:-1 tvg-id="Univision.us@KMEXDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FD65iNay.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Univision KMEX-DT",Univision KMEX-DT
 https://streaming-live-fcdn.api.prd.univisionnow.com/kmex/kmex.isml/hls/kmex.m3u8
 #EXTINF:-1 tvg-id="Univision.us@KUVNDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fa%2Faf%2FLogo_Univision_2019.svg%2F960px-Logo_Univision_2019.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Univision KUVN-DT",Univision KUVN-DT
 https://streaming-live-fcdn.api.prd.univisionnow.com/kuvn/kuvn.isml/hls/kuvn.m3u8
@@ -3492,8 +3496,6 @@ https://stream.swagit.com/live-edge/hastingsonhudsonny/smil:std-4x3-1-a/playlist
 https://jmp2.uk/plu-5d48678d34ceb37d3c458a55.m3u8
 #EXTINF:-1 tvg-id="WillametteFallsMediaCenter.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FKwlFyem.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Willamette Falls Media Center",Willamette Falls Media Center
 https://reflect-greater-clackamas-county-tv.cablecast.tv/live-7/live/stream-4/live.m3u8
-#EXTINF:-1 tvg-id="Willow.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fcricket.willow.tv%2F_nuxt%2Fimg%2Fwillow_blue_logo.362ed8e.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Sports" tvg-name="Willow",Willow
-https://tvsen5.aynaott.com/willowhd/index.m3u8
 #EXTINF:-1 tvg-id="WindowTV.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fwhiplash.cc%2Fassets%2Fimg%2Fchannels%2Fwindowtv.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Undefined" tvg-name="Window TV",Window TV
 https://cdn.whiplash.cc/whiplash-windowtv/index.m3u8
 #EXTINF:-1 tvg-id="WineWatchesWhiskey.us@HD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FMN89dfS.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Undefined" tvg-name="Wine Watches & Whiskey",Wine Watches & Whiskey
@@ -3587,7 +3589,7 @@ https://jmp2.uk/plu-6346935b94aa8c0007c5b7a2.m3u8
 https://jmp2.uk/plu-6176f39e709f160007ec61c3.m3u8
 #EXTINF:-1 tvg-id="50CentAction.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Fbcfb9977-809f-49ae-acc7-430f2c6ffb26%2F50CentAction_Logo_1500x1000_DarkBG_-_Chris_Connors.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Movies;Series" tvg-name="50 Cent Action",50 Cent Action
 https://amg00353-amg00353c49-vizio-us-7989.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="ABC.us@KEROTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FpvXZ8DX.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC KERO-TV",ABC KERO-TV
+#EXTINF:-1 tvg-id="ABC.us@KEROTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FCMANZWk.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC KERO-TV",ABC KERO-TV
 https://content.uplynk.com/channel/ff809e6d9ec34109abfb333f0d4444b5.m3u8
 #EXTINF:-1 tvg-id="ABC.us@KNXVTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FpvXZ8DX.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="ABC KNXV-TV",ABC KNXV-TV
 https://content.uplynk.com/channel/9deaf22aaa33461f9cac22e030ed00ec.m3u8
@@ -3857,11 +3859,11 @@ https://d2ny9lo79ujali.cloudfront.net/CBC_News_International.m3u8
 https://amg00788-cbc-amg00788c4-xumo-us-3045.playouts.now.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-id="CBCTelevision.ca@CBOTDT" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2Fv3DJUa8.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBC Television CBOT-DT",CBC Television CBOT-DT
 https://cbcrclinear-tor.akamaized.net/hls/live/2042762/CBCRCLINEAR_TOR_8/master5.m3u8
-#EXTINF:-1 tvg-id="CBS.us@KIROTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fee%2FCBS_logo_%25282020%2529.svg%2F960px-CBS_logo_%25282020%2529.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS KIRO-TV",CBS KIRO-TV
+#EXTINF:-1 tvg-id="CBS.us@KIROTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FsuvT0TN.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS KIRO-TV",CBS KIRO-TV
 https://amg00327-coxmediagroup-kirobreakingnews-vizious-vumic.amagi.tv/playlist/amg00327-coxmediagroup-kirobreakingnews-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="CBS.us@KMTVTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FE4PkyqN.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS KMTV-TV",CBS KMTV-TV
 https://content.uplynk.com/channel/328d1434fb51476cb6567c74d5b2cc70.m3u8
-#EXTINF:-1 tvg-id="CBS.us@WHIOTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2Fe%2Fee%2FCBS_logo_%25282020%2529.svg%2F960px-CBS_logo_%25282020%2529.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS WHIO-TV",CBS WHIO-TV
+#EXTINF:-1 tvg-id="CBS.us@WHIOTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fthumb.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F26%2FWHIO_7_%25282013%2529.svg%2F1920px-WHIO_7_%25282013%2529.svg.png%3Futm_source%3Den.wikipedia.org%26utm_campaign%3Dimageinfo%26utm_content%3Dthumbnail&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS WHIO-TV",CBS WHIO-TV
 https://amg00327-coxmediagroup-whiobreakingnews-vizious-stiqu.amagi.tv/playlist/amg00327-coxmediagroup-whiobreakingnews-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="CBS.us@WJAXTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FTBjVU9L.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="CBS WJAX-TV",CBS WJAX-TV
 https://amg00327-coxmediagroup-wjaxbreakingnews-vizious-zajcz.amagi.tv/playlist/amg00327-coxmediagroup-wjaxbreakingnews-vizious/playlist.m3u8
@@ -4230,7 +4232,7 @@ https://jmp2.uk/plu-6181262dc68b92000780fed2.m3u8
 https://jmp2.uk/plu-618124b2e53c8d00077b37f8.m3u8
 #EXTINF:-1 tvg-id="ForensicFiles.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FV5vvuLK.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Documentary" tvg-name="Forensic Files",Forensic Files
 https://jmp2.uk/plu-5bb1af6a268cae539bcedb0a.m3u8
-#EXTINF:-1 tvg-id="Fox.us@KRIV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimgx.fubo.tv%2Fstation_logos%2Ffox_c.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox KRIV",Fox KRIV
+#EXTINF:-1 tvg-id="Fox.us@KRIV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FAZ8MWRp.jpg&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox KRIV",Fox KRIV
 https://amg00488-foxdigital-amg00488c1-vizio-us-892.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox26houstonkriv-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@KSAZTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimgx.fubo.tv%2Fstation_logos%2Ffox_c.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox KSAZ-TV",Fox KSAZ-TV
 https://amg00488-foxdigital-amg00488c2-vizio-us-898.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox10ksazphoenix-vizious/playlist.m3u8
@@ -4242,7 +4244,7 @@ https://n15sb.host5245.com/63/index.m3u8
 https://amg00327-coxmediagroup-wfxtbreakingnews-vizious-bu33h.amagi.tv/ts-eu-w1-n2/playlist/amg00327-coxmediagroup-wfxtbreakingnews-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="Fox.us@WITI" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimgx.fubo.tv%2Fstation_logos%2Ffox_c.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox WITI",Fox WITI
 https://amg00488-foxdigital-amg00488c5-vizio-us-901.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox6milwaukeewiti-vizious/playlist.m3u8
-#EXTINF:-1 tvg-id="Fox.us@WNYW" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimgx.fubo.tv%2Fstation_logos%2Ffox_c.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox WNYW",Fox WNYW
+#EXTINF:-1 tvg-id="Fox.us@WNYW" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FzZd9Tkt.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="Fox WNYW",Fox WNYW
 https://amg00488-foxdigital-amg00488c7-vizio-us-903.playouts.now.amagi.tv/playlist/amg00488-foxdigitalfast-fox5newyorkwnyw-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="FoxBusinessNetwork.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F8%2F8a%2FFox_Business.svg%2F960px-Fox_Business.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Business" tvg-name="Fox Business Network",Fox Business Network
 https://247preview.foxbusiness.com/hls/live/2020026/fbnv3preview/primary.m3u8
@@ -4590,11 +4592,11 @@ https://amg01438-amg01438c15-vizio-us-10864.playouts.now.amagi.tv/playlist.m3u8
 https://content.uplynk.com/channel/5545aa8a7e5a480d85fd1cff8d0cf610.m3u8
 #EXTINF:-1 tvg-id="NBC.us@KSHBTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FnxY84W5.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC KSHB-TV",NBC KSHB-TV
 https://content.uplynk.com/channel/50d0fa1b042945a3a4f550f9b8412c83.m3u8
-#EXTINF:-1 tvg-id="NBC.us@WGBATV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FnxY84W5.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WGBA-TV",NBC WGBA-TV
+#EXTINF:-1 tvg-id="NBC.us@WGBATV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FbzgfmRL.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WGBA-TV",NBC WGBA-TV
 https://content.uplynk.com/channel/1fbfb28ae5044f619f75ae0adb011989.m3u8
 #EXTINF:-1 tvg-id="NBC.us@WPTVTV" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FnxY84W5.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WPTV-TV",NBC WPTV-TV
 https://content.uplynk.com/channel/b02350ef854c4eef8358eead1f59a5cc.m3u8
-#EXTINF:-1 tvg-id="NBC.us@WPXI" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FnxY84W5.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WPXI",NBC WPXI
+#EXTINF:-1 tvg-id="NBC.us@WPXI" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2FMNSBpDW.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="NBC WPXI",NBC WPXI
 https://amg00327-coxmediagroup-wpxibreakingnews-vizious-pmku2.amagi.tv/ts-eu-w1-n2/playlist/amg00327-coxmediagroup-wpxibreakingnews-vizious/playlist.m3u8
 #EXTINF:-1 tvg-id="NBCLXHome.us@HD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2F7%2F70%2FNBC_LX_Home_2023.svg&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Entertainment;Lifestyle" tvg-name="NBC LX Home",NBC LX Home
 https://dn7vkzd5khpp3.cloudfront.net/v1/manifest/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-jnz0hbnuaajo2/b3d9d2ee-94c1-4de2-bb46-b1ed009f4f30/4.m3u8
@@ -5164,11 +5166,11 @@ https://jmp2.uk/plu-601a0342dcf4370007566891.m3u8
 #EXTINF:-1 tvg-id="TinyHouseNation.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fi.imgur.com%2Fai1P06C.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Series" tvg-name="Tiny House Nation",Tiny House Nation
 https://pb-yxy31pwnm3mp2.akamaized.net/v1/aenetworks_tinyhousenation_1/samsungheadend_us/latest/main/hls/playlist.m3u8
 #EXTINF:-1 tvg-id="TNT.us@East" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F24%2FTNT_Logo_2016.svg%2F960px-TNT_Logo_2016.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="TNT (United States)",TNT (United States)
+http://212.5.144.156/tnt/index.m3u8
+#EXTINF:-1 tvg-id="TNT.us@East" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F24%2FTNT_Logo_2016.svg%2F960px-TNT_Logo_2016.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="TNT (United States)",TNT (United States)
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
 #EXTINF:-1 tvg-id="TNT.us@East" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F24%2FTNT_Logo_2016.svg%2F960px-TNT_Logo_2016.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="TNT (United States)",TNT (United States)
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_2_1964000.m3u8
-#EXTINF:-1 tvg-id="TNT.us@East" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F24%2FTNT_Logo_2016.svg%2F960px-TNT_Logo_2016.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="TNT (United States)",TNT (United States)
-https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_3_1464000.m3u8
 #EXTINF:-1 tvg-id="TNT.us@East" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F24%2FTNT_Logo_2016.svg%2F960px-TNT_Logo_2016.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="TNT (United States)",TNT (United States)
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_4_1064000.m3u8
 #EXTINF:-1 tvg-id="TNT.us@West" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fupload.wikimedia.org%2Fwikipedia%2Fcommons%2Fthumb%2F2%2F24%2FTNT_Logo_2016.svg%2F960px-TNT_Logo_2016.svg.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="General" tvg-name="TNT (United States) West",TNT (United States) West
@@ -5302,8 +5304,6 @@ https://stream.weathernationtv.com/WNTVStirr_eokxldieulowixkdimn/ND1/playlistSCT
 https://dada973c.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fV2VhdGhlck5hdGlvblRWX0hMUw/playlist.m3u8
 #EXTINF:-1 tvg-id="WeedsNurseJackie.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fimages.pluto.tv%2Fchannels%2F688a44cf5d73ec0a3f49718b%2FcolorLogoPNG_1756145413989.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Series" tvg-name="Weeds & Nurse Jackie",Weeds & Nurse Jackie
 https://amg00353-amg00353c38-vizio-us-10595.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 tvg-id="Willow.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fcricket.willow.tv%2F_nuxt%2Fimg%2Fwillow_blue_logo.362ed8e.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Sports" tvg-name="Willow",Willow
-https://tvsen7.aynaott.com/rEBp38Ax/index.m3u8
 #EXTINF:-1 tvg-id="WillowSports.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Facf3d1d8-c53e-49ca-86e9-0d9410b106b4%2FWillow_Sports_dark_Background_1500_1000_color.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Sports" tvg-name="Willow Sports",Willow Sports
 https://jmp2.uk/plu-6972546cc62833833a187f50.m3u8
 #EXTINF:-1 tvg-id="WillowSports.us@SD" tvg-logo="https://wsrv.nl/?url=https%3A%2F%2Fprovider-static.plex.tv%2Fepg%2Fcms%2Fproduction%2Facf3d1d8-c53e-49ca-86e9-0d9410b106b4%2FWillow_Sports_dark_Background_1500_1000_color.png&w=600&h=900&fit=contain&cbg=181818&output=png" group-title="Sports" tvg-name="Willow Sports",Willow Sports
